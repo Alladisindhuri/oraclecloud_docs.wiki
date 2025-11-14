@@ -65,15 +65,50 @@ Default policy while creating tenancy
 
 Lets see some examples to create policies for different groups based on their requirement.
 
-1. Inspect: Inspect access for group name: GroupAuditors
+### 1. Inspect: Inspect access for group name: GroupAuditors
 
-Statement: Allow GroupAuditors to inspect all-resources in compartment Production
+Statement: Allow group Auditors to inspect all-resources in compartment Amazon
 
 Steps to create policy:
 
 Click on create policy. Give the required details and click on create.
 
-<img width="1915" height="869" alt="image" src="https://github.com/user-attachments/assets/e298d231-ca09-4a48-a15a-b44d621ea74e" />
+<img width="1919" height="845" alt="image" src="https://github.com/user-attachments/assets/9a1d264e-655b-4acb-afec-dff130c4cdf9" />
 
-<img width="1903" height="846" alt="image" src="https://github.com/user-attachments/assets/ecc8720e-32ab-4176-a04d-62b24911e488" />
+<img width="1904" height="833" alt="image" src="https://github.com/user-attachments/assets/02807f50-d1fa-4498-bc63-2f0a33512ff9" />
+
+
+2. Read: Read access for group name: TenacyViewers
+
+Statement : Allow group TenacyViewers to read all-resources in tenancy
+
+Steps to create policy:
+
+Click on create policy. Give the required details and click on create.
+
+<img width="1915" height="851" alt="image" src="https://github.com/user-attachments/assets/960f45b2-10f3-4f57-9923-7597d0d6ac34" />
+
+<img width="1919" height="817" alt="image" src="https://github.com/user-attachments/assets/0fd4903d-754d-4c9e-bd8f-338a6d976c07" />
+
+3. Use: Use access for group name: NetworkPowerUsers
+
+Statement: Allow group NetworkPowerUsers to use virtual-network-family in tenancy
+
+
+<img width="1914" height="872" alt="image" src="https://github.com/user-attachments/assets/fdce40cd-6781-4f34-9105-0c09950ff5f1" />
+
+<img width="1915" height="823" alt="image" src="https://github.com/user-attachments/assets/20cdea3b-3ee0-46ce-a398-5991e8036e05" />
+
+<img width="1899" height="826" alt="image" src="https://github.com/user-attachments/assets/b9c35e3e-ed05-45a2-a0d4-664fca177f21" />
+
+4. Manage: manage access for group name: NetworkAdmins
+
+Statement: Allow group NetworkAdmins to manage virtual-network-family in tenancy
+
+<img width="1886" height="822" alt="image" src="https://github.com/user-attachments/assets/52f3457b-7076-4dbd-8441-aac5fb4eaa3c" />
+
+<img width="1895" height="780" alt="image" src="https://github.com/user-attachments/assets/5b11cbd0-a7d1-4d3e-8a97-c494bcb8a1e1" />
+
+<img width="1919" height="797" alt="image" src="https://github.com/user-attachments/assets/22d30500-4be5-47f0-8379-773794dcba99" />
+
 
