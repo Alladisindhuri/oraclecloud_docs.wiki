@@ -131,6 +131,17 @@ Here are the step-by-step instructions to create a new user account via the OCI 
 
 <img width="1901" height="952" alt="image" src="https://github.com/user-attachments/assets/fc987bc5-2835-488c-8c06-76c17175a39d" />
 
+* while creating a new user we can also select pre existing groups.
+
+<img width="1913" height="949" alt="image" src="https://github.com/user-attachments/assets/cce2c07c-8a1c-4837-90ba-5a9147eaaa8c" />
+
+Now click on "NetworkAdmins" checkbox from list of groups shown below.
+
+<img width="1917" height="870" alt="image" src="https://github.com/user-attachments/assets/fa68a908-db58-43b4-acde-84fb79854a18" />
+
+Now click on create.
+
+<img width="1913" height="911" alt="image" src="https://github.com/user-attachments/assets/bc6449d9-fab3-4ebd-9c3d-18cdffbc150c" />
 
 
 
