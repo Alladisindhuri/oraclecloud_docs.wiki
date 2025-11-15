@@ -1,6 +1,6 @@
 # Creation of Users and Groups
 
-## ** 1. Creation Of Users**
+## 1. Creation Of Users
 
 The process for creating users in Oracle Cloud Infrastructure (OCI) involves working within the Identity & Access Management (IAM) service, specifically within your Identity Domain.
 
