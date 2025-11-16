@@ -1,5 +1,6 @@
+# Logical Separation of Services
 The primary mechanism for the logical separation of services and resources in Oracle Cloud Infrastructure (OCI) is compartments. 
-### **Compartments:** 
+## **Compartments:** 
 These are cross-region, logical containers used to organize and isolate your OCI resources (e.g., compute instances, databases, virtual cloud networks) within your tenancy.
 
 **Access Control:** Administrators use Oracle Identity and Access Management (IAM) policies to control who can access which resources within a specific compartment and what actions they can perform, thus enforcing segregation of duties.
@@ -8,16 +9,17 @@ These are cross-region, logical containers used to organize and isolate your OCI
 
 **Governance:** They help in managing costs by enabling charge-back models, setting budgets, and enforcing quotas on resource consumption.
 
-### Tenancy (Account): 
+## Tenancy (Account)
 This is the root, isolated partition created for your company when you sign up for OCI. All compartments and resources ultimately reside within a single tenancy.
 
-### Identity Domains: 
+## Identity Domains 
 These represent a user population with associated configurations and security settings. They facilitate the management of different user types (e.g., employees vs. partners) with distinct access policies.
 
-### Virtual Cloud Networks (VCNs): 
+## Virtual Cloud Networks (VCNs)
 At the networking level, VCNs provide private, isolated network environments in the cloud. You can further segment VCNs into private and public subnets, using security lists and network security groups to control traffic flow between resources for enhanced isolation. 
 
 ## Steps to Create a Compartment in OCI
+
 > Sign In and Navigate
 * Sign in to the Oracle Cloud Console.
 
