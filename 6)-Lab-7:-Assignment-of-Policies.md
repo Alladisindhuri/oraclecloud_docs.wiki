@@ -10,7 +10,7 @@ OCI policies are a core part of Oracle Cloud Infrastructure's Identity and Acces
 
 **Scope:** Policies can be attached to a tenancy (global level) or a specific compartment (local level). 
 
-**Levels of access:** 
+## **Levels of access:** 
 
 Actions are defined by verbs that correspond to increasing levels of permission: 
 
@@ -24,7 +24,7 @@ Actions are defined by verbs that correspond to increasing levels of permission:
 
 **Conditions:** Policies can include conditions to restrict access based on variables, such as resource tags or time of day. 
 
-### 📝 Policy Syntax and Structure
+## 📝 Policy Syntax and Structure
 Every OCI policy consists of one or more statements following a simple, clear syntax:Allow < subject > to < verb > < resource-type > in < location > [where < conditions >]
 
 <img width="1261" height="322" alt="image" src="https://github.com/user-attachments/assets/02a3b376-0749-4772-b8ee-a1a5c2ab1a42" />
@@ -59,7 +59,7 @@ This specifies the resource family or type, such as:
 
 * **virtual-network-family:** Covers VCNs, subnets, route tables, etc.
 
-Applying policies for groups:
+## Applying policies for groups:
 
 Default policy while creating tenancy
 
