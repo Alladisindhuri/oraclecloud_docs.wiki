@@ -1,3 +1,5 @@
+# Policies
+
 OCI policies are a core part of Oracle Cloud Infrastructure's Identity and Access Management (IAM) for controlling access to resources by granting permissions to users or groups.
 
 **Structure:** A policy is a collection of one or more statements written in English. 
