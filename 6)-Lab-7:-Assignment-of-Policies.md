@@ -80,7 +80,7 @@ Click on create policy. Give the required details and click on create.
 <img width="1904" height="833" alt="image" src="https://github.com/user-attachments/assets/02807f50-d1fa-4498-bc63-2f0a33512ff9" />
 
 
-2. Read: Read access for group name: TenacyViewers
+### 2. Read: Read access for group name: TenacyViewers
 
 Statement : Allow group TenacyViewers to read all-resources in tenancy
 
@@ -92,7 +92,7 @@ Click on create policy. Give the required details and click on create.
 
 <img width="1919" height="817" alt="image" src="https://github.com/user-attachments/assets/0fd4903d-754d-4c9e-bd8f-338a6d976c07" />
 
-3. Use: Use access for group name: NetworkPowerUsers
+### 3. Use: Use access for group name: NetworkPowerUsers
 
 Statement: Allow group NetworkPowerUsers to use virtual-network-family in tenancy
 
@@ -103,7 +103,7 @@ Statement: Allow group NetworkPowerUsers to use virtual-network-family in tenanc
 
 <img width="1899" height="826" alt="image" src="https://github.com/user-attachments/assets/b9c35e3e-ed05-45a2-a0d4-664fca177f21" />
 
-4. Manage: manage access for group name: NetworkAdmins
+### 4. Manage: manage access for group name: NetworkAdmins
 
 Statement: Allow group NetworkAdmins to manage virtual-network-family in tenancy
 
