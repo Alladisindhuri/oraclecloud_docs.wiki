@@ -1,61 +1,67 @@
-# 🌐 Cloud Networking with CIDR
-## Overview
-Cloud networking uses CIDR (Classless Inter-Domain Routing) to define and manage IP address ranges for services like Virtual Private Clouds (VPCs) and subnets, allowing for flexible and efficient allocation of IP addresses.
-CIDR notation (e.g., 192.168.1.0/24) replaces older class-based addressing. It uses a prefix length to specify how many bits of an IP address identify the network versus the host. This reduces IP address waste and simplifies routing by enabling both subnetting (breaking a large network into smaller ones) and supernetting (combining smaller networks).
 
-## 🔎 How It Works
-CIDR Notation
-- Format: IP_address/prefix_length
-- Example: 192.168.1.0/24
-- /24 → first 24 bits = network identifier
-- Remaining 8 bits = host addresses
-This is more efficient than the old classful system (Class A, B, C), which allocated addresses in fixed-size blocks.
+# 🏠 OCI Cloud Documentation Home
 
-## ✅ Benefits of Cloud Networking with CIDR
-- Flexibility: Create custom-sized networks (subnets) within a larger CIDR block (e.g., within a VPC).
-- Efficiency: Minimize IP waste by defining ranges based on the exact number of IPs needed.
-- Scalability: Simplify management of large, complex cloud networks; routers handle routing tables more efficiently.
-- Security: Subnetting allows isolated segments for different resources, improving traffic control.
-- Simplified Routing: Reduce routing table size by grouping networks together (supernetting).
+Welcome to the **Oracle Cloud Infrastructure (OCI) Wiki**.  
+This space provides guidance, best practices, and step-by-step instructions for working with OCI services, designed to help teams build, secure, and scale cloud environments effectively.
 
-## 🛠 Examples in Cloud Environments
-- VPCs: Define a VPC with a CIDR block (e.g., 10.0.0.0/16) to reserve private IP space.
-- Subnets: Create subnets within the VPC using smaller CIDR blocks (e.g., 10.0.1.0/24, 10.0.2.0/24).
-- Resource Allocation: Assign unique IPs from subnet CIDR blocks to virtual machines and cloud resources.
-- Security Groups: Use CIDR to define IP ranges allowed to access resources.
+---
 
-### 📌 Summary
-CIDR provides a flexible, efficient, and secure way to manage IP addressing in cloud environments. By replacing rigid class-based addressing, it enables scalable architectures, reduces waste, and simplifies routing — making it the backbone of modern cloud networking.
+## 🌐 Overview
+Oracle Cloud Infrastructure (OCI) is a set of cloud services that enables you to build and run applications in a highly available, secure, and scalable environment.  
 
-## Step-by-Step Guide to Using MXToolbox Subnet Calculator
-1. Access the Tool
-- Go to the official MXToolbox Subnet Calculator: [MXToolbox Subnet Calculator](https://mxtoolbox.com/SubnetCalculator.aspx).
-2. Enter Your IP Range
-- You can input:
-- CIDR Notation: Example → 192.168.1.0/24
-- IP Address + Mask: Example → 192.168.1.0 and select /24 from the mask dropdown.
-3. Review the Output
-The calculator will generate:
-- Network Address → The base address of the subnet.
-- Subnet Mask → The mask in dotted-decimal format (e.g., 255.255.255.0).
-- Usable Host Range → The first and last usable IPs in the subnet.
-- Total Hosts → Number of usable IPs available.
-4. Apply in Cloud/Network Design
-- Use the results to plan VPCs, subnets, and firewall rules in cloud environments.
-- Helps ensure efficient IP allocation and avoid overlaps.
-- Useful for network operators and service providers who frequently allocate subnets.
+Key features include:
+- **Compute**: Virtual machines, bare metal, and autoscaling  
+- **Networking**: VCNs, subnets, gateways, and CIDR-based IP management  
+- **Storage**: Block, object, and file storage  
+- **Databases**: Autonomous Database, Exadata, and managed DB services  
+- **Security & IAM**: Policies, compartments, and identity federation  
 
-### 📌 Example Walkthrough
-- Input: 192.168.1.0/24
-- Network Address: 192.168.1.0
-- Subnet Mask: 255.255.255.0
-- Usable Range: 192.168.1.1 – 192.168.1.254
-- Broadcast: 192.168.1.255
-- Total Hosts: 254
+---
 
-### ✅ Key Benefits of MXToolbox Subnet Calculator
-- Quick conversion between CIDR and subnet masks.
-- Accurate host range calculation for planning.
-- Easy to use for both IPv4 and IPv6.
-- Free and browser-based, no installation required.
+## 📂 Documentation Sections
 
+### 1. Getting Started
+- [OCI Basics](oci-basics.md)  
+- [Setting up Tenancy & Compartments](tenancy-compartments.md)  
+- [IAM Policies & Governance](iam-policies.md)  
+
+### 2. Networking
+- [Virtual Cloud Networks (VCNs)](vcn-overview.md)  
+- [Subnets & CIDR Blocks](subnets-cidr.md)  
+- [Gateways (Internet, NAT, Service)](gateways.md)  
+- [Security Lists & Network Security Groups](security-groups.md)  
+
+### 3. Compute
+- [Launching Instances](compute-instances.md)  
+- [Autoscaling & Load Balancing](autoscaling-loadbalancing.md)  
+- [Instance Configuration & Metadata](instance-config.md)  
+
+### 4. Storage
+- [Block Volumes](block-storage.md)  
+- [Object Storage](object-storage.md)  
+- [File Storage](file-storage.md)  
+
+### 5. Databases
+- [Autonomous Database](autonomous-db.md)  
+- [Exadata Cloud Service](exadata.md)  
+- [Database Backup & Recovery](db-backup-recovery.md)  
+
+### 6. Security & Governance
+- [Compartments & Policies](compartments-policies.md)  
+- [Audit & Logging](audit-logging.md)  
+- [Encryption & Key Management](encryption-kms.md)  
+
+### 7. Operations
+- [Monitoring & Alarms](monitoring.md)  
+- [Cost Management](cost-management.md)  
+- [Troubleshooting Guides](troubleshooting.md)  
+
+---
+
+## 📌 Best Practices
+- Use **compartments** to organize resources by project or team  
+- Apply **least privilege IAM policies** for security  
+- Plan **CIDR blocks** carefully to avoid IP conflicts  
+- Enable **monitoring and logging** for visibility  
+- Document **naming conventions** for consistency across environments  
+  
