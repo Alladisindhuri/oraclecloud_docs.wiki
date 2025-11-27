@@ -125,5 +125,5 @@ Takeaway:
 
 * We have successfully Created a Security List.
 * Added them to the required Subnets.
-* Removed Default Securitu List. 
+* Removed Default Security List. 
 
