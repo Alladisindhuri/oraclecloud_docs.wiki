@@ -21,7 +21,7 @@ Source Type :CIDR The CIDR block where the traffic originates from. Use 0.0.0.0/
 
 * OCI has confilicting rules, it will first check the less IP CIDR range and execute the rule and then checks the rule which has more IP CIDR range.
 
-*In OCI, with the VCN subnet, if there are mutiple instances/services/resources, Security lists does noty apply. Anything is allowed.(eg: public subnet i.e 10.0.0.0/24 CIDR range); Same for private CIDR. 
+*In OCI, with the VCN subnet, if there are mutiple instances/services/resources, Security lists does noty apply. Anything is allowed.(eg: public subnet i.e 10.0.0.0/24 CIDR range i.e all the traffic in this range can communicate with each other in this range); Same for private CIDR. 
 
 ### Steps to add Ingress Rules
 
