@@ -1,10 +1,25 @@
 # Adding rules in Security List in OCI
 
-## Steps to add rules in Security List
+## Security Rules
+are firewall rules that control network traffic to and from virtual networks interface cards
 
-There are two types of Rules
-1. Ingress
-2. Egress
+Let's learn important aspects of security rules that needs to be understand to implement them. How to create, manage, and apply security rules varies between security lists and network security groups.
+
+## Parts of Security Rules
+* There are two types of Rules
+1. Ingress : Ingress is inbound traffic to the VNIC
+2. Egress : Egress is outbound traffic from the VNIC.
+
+* **Source type and source:** For ingress rules only; the source you provide depends on the source type you choose. These source types are allowed:
+Source Type :CIDR The CIDR block where the traffic originates from. Use 0.0.0.0/0 to indicate all IP addresses. The prefix is required. For example, include the /32 if specifying an individual IP address.
+
+* **Destination type and destination:** For egress rules only; the destination you provide depends on the destination type you choose. These destination types are allowed:
+
+* Desctination Type: CIDR The CIDR block that the traffic is destined for. Use 0.0.0.0/0 to indicate all IP addresses. The prefix is required. For example, include the /32 if specifying an individual IP address
+
+* In OCI follows default Deny.
+
+* OCI has confilicting rules, it will first check the less IP CIDR range and execute the rule and then checks the rule which has more IP CIDR range.
 
 ### Steps to add Ingress Rules
 
