@@ -1,4 +1,53 @@
 # Tags in OCI
+<HTML><HEAD></HEAD><BODY><!--StartFragment --><p>OCI Tags and Tag Namespaces</p>
+<p>📌 Overview</p>
+<p>Tags in Oracle Cloud Infrastructure (OCI) are metadata you attach to resources to improve <strong>organization, governance, automation, and cost tracking</strong>.<br/>
+Tag namespaces are logical containers that group related tags, ensuring <strong>consistency and enforceability</strong> across your tenancy.</p>
+<p></p>
+<p>🏷️ Types of Tags</p>
+<ul><li><strong>Free-form tags</strong></li>
+<ul><li>Simple key–value pairs.</li>
+<li>Flexible but prone to inconsistency.</li>
+<li>Example: <code>Department=Finance</code>.</li>
+</ul>
+<li><strong>Defined tags</strong></li>
+</ul>
+<ul><li>Pre-created keys within a <strong>tag namespace</strong>.</li>
+<li>Enforceable via IAM policies.</li>
+<li>Example: <code>CostCenter=1234</code> under namespace <code>Finance</code>.</li>
+</ul>
+<p></p>
+<p>📂 Tag Namespaces</p>
+<ul><li><strong>Definition:</strong> A container for defined tags.</li>
+<li><strong>Purpose:</strong> Organize related tags (e.g., <code>Environment</code>, <code>Owner</code>, <code>Project</code>).</li>
+<li><strong>Lifecycle:</strong> Can be created, updated, retired, or reactivated.</li>
+<li><strong>Standard Namespaces:</strong> Oracle provides common ones (like <code>CostCenter</code>, <code>Owner</code>) that can be imported.</li>
+</ul>
+<p></p>
+<p>🔑 Common Uses</p>
+<p>
+  |  
+-- | --
+  | CostCenter=1234Project=Migration
+  | Environment=ProdDepartment=HR
+  | Department=Finance
+  |  
+  |  
+  | OwnerProject
+
+
+</p>
+<p></p>
+<p>⚙️ Best Practices</p>
+<ul><li>✅ Prefer <strong>defined tags</strong> over free-form tags for governance.</li>
+<li>✅ Establish a <strong>tagging policy</strong> (mandatory keys like <code>Owner</code>, <code>Environment</code>, <code>CostCenter</code>).</li>
+<li>✅ Automate tagging with <strong>Terraform/Resource Manager</strong>.</li>
+<li>✅ Retire unused namespaces to reduce clutter.</li>
+<li>✅ Enforce <strong>mandatory tagging</strong> at compartment level.</li>
+</ul>
+<p></p>
+<p></p>
+<!--EndFragment --></BODY></HTML>
 
 ## Steps to Create Tags
 
