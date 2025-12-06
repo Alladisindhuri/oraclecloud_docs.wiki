@@ -17,7 +17,7 @@ Key features include:
 - **Security & IAM**: Policies, compartments, and identity federation  
 
 ---
-
+  <!-- 
 ## 📂 Documentation Sections
 
 ### 1. Getting Started
@@ -63,5 +63,6 @@ Key features include:
 - Apply **least privilege IAM policies** for security  
 - Plan **CIDR blocks** carefully to avoid IP conflicts  
 - Enable **monitoring and logging** for visibility  
-- Document **naming conventions** for consistency across environments  
+- Document **naming conventions** for consistency across environments   -->
+
   
