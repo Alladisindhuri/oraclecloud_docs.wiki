@@ -17,20 +17,21 @@
 <img width="1918" height="1014" alt="image" src="https://github.com/user-attachments/assets/78d0e800-bc7b-49da-913a-c85c168f7a40" />
 
 <img width="922" height="575" alt="image" src="https://github.com/user-attachments/assets/880bc342-3d28-4718-816f-108c6fd06f28" />
-Click on select as desctination repository. Click on open. Click on Allow. Click on continue in browser.
-<img width="1775" height="1001" alt="image" src="https://github.com/user-attachments/assets/401306ec-f7a4-4f3b-87cc-d1ee6baad70e" />
-<img width="1775" height="1001" alt="image" src="https://github.com/user-attachments/assets/9ffbd327-0e45-468c-89b1-d32950ebaf77" />
+
+5. Click on select as desctination repository. Click on open. Click on Allow. Click on continue in browser.
+
 <img width="1775" height="996" alt="image" src="https://github.com/user-attachments/assets/e020a76e-3ccf-416a-a025-0ad54640a8ed" />
 <img width="1885" height="995" alt="image" src="https://github.com/user-attachments/assets/67832d0a-be58-4f07-827b-d41b3bbef04e" />
 
-5.Now Authorize
+6. Now Authorize
 
 <img width="1722" height="1015" alt="image" src="https://github.com/user-attachments/assets/00663033-3703-4147-8200-7533ea0e8b23" />
+
 <img width="1919" height="1013" alt="image" src="https://github.com/user-attachments/assets/c31b1664-9777-4a2b-a5f6-4458343a391a" />
 
 6. Open the readme file in the VS code.
-<img width="1919" height="1006" alt="image" src="https://github.com/user-attachments/assets/1d33c2b1-ebc6-45ae-b51b-06493fdb04cb" />
 
+<img width="1919" height="1006" alt="image" src="https://github.com/user-attachments/assets/1d33c2b1-ebc6-45ae-b51b-06493fdb04cb" />
 
 7. Add some content in the readme file.Save it.
 
