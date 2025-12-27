@@ -1,3 +1,5 @@
+# Configure Remote Repo and understand basic parameters
+
 ## Steps to Create a Remote Repo for OCI Terraform
 
 1. First login to github. Go to repositories. Click on New. Give a name. Add a readme file. Click on Create Repository.
