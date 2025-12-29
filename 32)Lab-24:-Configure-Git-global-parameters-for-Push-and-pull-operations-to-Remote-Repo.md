@@ -57,3 +57,26 @@ Now the changes are in Sync with Github.
 <img width="1895" height="723" alt="image" src="https://github.com/user-attachments/assets/9b9f50cc-411e-4c86-8dea-2063f906d5d4" />
 
 <img width="1901" height="847" alt="image" src="https://github.com/user-attachments/assets/6a0c6e17-bcc4-416a-98bf-e4f7ed90d7c2" />
+
+## Global "Push" Configurations
+These settings determine how Git handles the git push command when you don't specify a branch or remote.
+
+Default Push Behavior
+This defines which branches are pushed by default.
+
+Simple (Recommended/Default): Pushes only the current branch to its upstream, and only if the names match. git config --global push.default simple
+
+Current: Pushes the current branch to a branch of the same name on the remote, regardless of upstream configuration. git config --global push.default current
+
+Auto-Setup Remote
+If you often create new local branches and hate typing --set-upstream origin <branch>, use this:
+
+Auto-Track: git config --global push.autoSetupRemote true (This automatically sets up the tracking relationship on the first push.)
+
+## Global "Pull" Configurations
+These settings change how git pull (which is a fetch + merge) behaves.
+
+Rebase vs. Merge
+Rebase (Cleaner History): Instead of creating a "Merge branch..." commit every time you pull, this reapplies your local commits on top of the incoming changes. git config --global pull.rebase true
+
+Fast-Forward Only: This ensures that git pull only succeeds if it can be done without a merge commit or rebase. git config --global pull.ff only
