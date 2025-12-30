@@ -36,6 +36,8 @@
 
 <img width="1900" height="989" alt="image" src="https://github.com/user-attachments/assets/e86d07f1-4f2c-4ce9-b5cf-375b2b39bb5e" />
 
-10. Restart System and type terraform -v in git Bash.
+10. Reboot System and type terraform -v in git Bash.
+
+<img width="1687" height="925" alt="image" src="https://github.com/user-attachments/assets/e45103db-15e3-4cd6-b8f3-8100e27a80ae" />
 
 
