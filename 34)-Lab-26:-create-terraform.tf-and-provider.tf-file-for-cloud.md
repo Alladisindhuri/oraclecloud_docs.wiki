@@ -78,3 +78,10 @@ IntelliSense Activation: Now, VS Code "sees" the downloaded plugins. If you type
 
 <img width="1450" height="566" alt="image" src="https://github.com/user-attachments/assets/ff083755-fdc7-48f0-8746-d02319ede918" />
 
+11. Now Commit the terraform.tf and Provider.tf files in git hub. Stage the changes. Commit the changes and Sync the changes.
+
+<img width="1919" height="980" alt="image" src="https://github.com/user-attachments/assets/53702ed8-d5e5-4745-91b3-cf64e16dfab5" />
+<img width="1905" height="922" alt="image" src="https://github.com/user-attachments/assets/c21a450f-5fc0-4f73-ab37-70565a6ef9a0" />
+<img width="1890" height="962" alt="image" src="https://github.com/user-attachments/assets/38c81091-741e-4626-9744-83792aee6af2" />
+
+
