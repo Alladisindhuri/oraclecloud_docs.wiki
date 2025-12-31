@@ -62,5 +62,19 @@ IntelliSense Activation: Now, VS Code "sees" the downloaded plugins. If you type
 6. Now for finger print. Go to identity and Security. My Profile. Click on Add API key.
 <img width="1861" height="585" alt="image" src="https://github.com/user-attachments/assets/1e3d174f-59a6-4121-9a42-586ae2255240" />
 
+7. Choose public key file, if you have a public and private key files downloaded. otherwise generate API key pair and then choose public key file.
 
+<img width="1906" height="832" alt="image" src="https://github.com/user-attachments/assets/6418a255-2540-4719-a20f-d5879116ff88" />
+
+8. Now click on Add.
+
+<img width="1912" height="843" alt="image" src="https://github.com/user-attachments/assets/ab0a82f9-ac7a-4787-a083-342551b2f3f7" />
+
+9. Copy the finger print and paste it in VS Code.
+
+<img width="1912" height="786" alt="image" src="https://github.com/user-attachments/assets/fa514ae0-0d7a-44d5-98d7-cba52fd35c18" />
+
+10. Now enter the Private Key path in VS Code Provider.tf file. Enter Region. Save the file.
+
+<img width="1450" height="566" alt="image" src="https://github.com/user-attachments/assets/ff083755-fdc7-48f0-8746-d02319ede918" />
 
