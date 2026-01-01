@@ -131,12 +131,17 @@ The terraform.tfstate file is the "Memory" or "Single Source of Truth" for your 
 
 ## Create Security List
 
-1. create
+1. create security_lists.tf file in oci-terraform. 
+2. Add code for Security list.
+3. Provide detais like compartment_id, VCN_id, display name, ingress security rules, tags.
+4. Save and execute terraform. Check for correctness.
+5.Stage changes to git hub. Commit and sync changes.
+6. Execute terraform apply. check for correctness. Approve yes.
 
 <img width="1742" height="981" alt="image" src="https://github.com/user-attachments/assets/4a6529d8-482c-4c05-9d5c-d07dd1d866f2" />
 
+7. Check if Security list is created in OCi.
 
-OCi
 <img width="1917" height="864" alt="image" src="https://github.com/user-attachments/assets/10c99601-db01-43b4-9711-d209eb640b36" />
 
 
@@ -188,27 +193,36 @@ Not used | 10.0.2.128/25 | 10.0.2.128 | 10.0.2.255
 
 
 ## Create Public Subnet
-
-terraform apply
+1. create Subnets.tf file in oci-terraform. 
+2. Add code for public subnet
+3. Provide detais like compartment_id, VCN_id, display name, cidr block, dnslabel, routetable id, security list id,tags.
+4. Save and execute terraform. Check for correctness.
+5.Stage changes to git hub. Commit and sync changes.
+6. Execute terraform apply. check for correctness. Approve yes.
 <img width="1873" height="966" alt="image" src="https://github.com/user-attachments/assets/ac43e1a7-53f1-4cf8-b4ba-e8c2a2665c8b" />
 
-OCI
+7. Check OCI for Public Subnet creation.
 
 <img width="1908" height="951" alt="image" src="https://github.com/user-attachments/assets/f07c8bfe-6492-4e47-8b48-5470ededef53" />
 
 
 ## Create Private subnet
+1. create Subnets.tf file in oci-terraform. 
+2. Add code for public subnet
+3. Provide detais like compartment_id, VCN_id, display name, cidr block, dnslabel, routetable id, security list id,tags.
+4. Save and execute terraform. Check for correctness.
+5.Stage changes to git hub. Commit and sync changes.
+6. Execute terraform apply. check for correctness. Approve yes.
 
-terraform apply
 <img width="1888" height="1002" alt="image" src="https://github.com/user-attachments/assets/df97a765-61e4-4d89-8e8d-0be6b3bf78cb" />
 
-OCI
+7. Check OCI for private subnet creation. I have attached public subnet route table for private subnet. Now changing it to default.
 
 <img width="1912" height="907" alt="image" src="https://github.com/user-attachments/assets/8145bc21-b67c-4623-9567-f43cbc7a301f" />
 
 <img width="1905" height="820" alt="image" src="https://github.com/user-attachments/assets/dd4ed743-1be0-48a5-9265-b9deb9df3e83" />
 
-Changed OCID for route table in the private subnet code. applied changes.
+8. Changed OCID for route table in the private subnet code. applied changes.
 
 <img width="1902" height="847" alt="image" src="https://github.com/user-attachments/assets/ae8b5ae0-d4f1-4ff8-a018-626b5492e8cf" />
 
