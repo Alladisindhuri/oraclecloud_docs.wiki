@@ -1,4 +1,5 @@
-# 📖 MASTER GUIDE: CODE REVIEWS & COLLABORATION
+# 📖 CODE REVIEWS & COLLABORATION
+This document serves as the standard operating procedure for performing code reviews within our DevOps and Cloud Infrastructure team. Code reviews are the "Gatekeeper" of quality, ensuring that every change is secure, efficient, and well-documented.
 ## 1. TECHNICAL EXECUTION: HOW TO REVIEW
 To begin, go to the Pull Request (PR) and click the "Files changed" tab.
 
