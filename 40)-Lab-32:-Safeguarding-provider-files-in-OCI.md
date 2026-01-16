@@ -65,5 +65,6 @@ When we run the terraform codes in terminal.
 
 use source .env command before running the current session to load environment variables.
 
+<img width="1767" height="978" alt="image" src="https://github.com/user-attachments/assets/07851a64-a139-4fb2-80a3-686c259cd995" />
 
 
