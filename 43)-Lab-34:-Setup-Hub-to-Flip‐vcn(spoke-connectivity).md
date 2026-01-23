@@ -76,4 +76,35 @@ B. Ingress Rule in Flip_SL(Allow traffic from HUB VCN
 
 <img width="1880" height="832" alt="image" src="https://github.com/user-attachments/assets/6acd045e-5e1f-45e7-a6b6-54fc272d11a3" />
 
+Instances:
+
+Bastion Server:
+
+<img width="1918" height="1075" alt="image" src="https://github.com/user-attachments/assets/3fbb3337-546b-4162-9430-d4f9c6923ac3" />
+
+<img width="1919" height="1075" alt="image" src="https://github.com/user-attachments/assets/d6d2602d-f825-4caa-94d9-379ca766499d" />
+
+Flip App Server:
+
+<img width="1919" height="1070" alt="image" src="https://github.com/user-attachments/assets/2018faeb-2b7b-4825-b313-4af82fae1ca7" />
+
+<img width="1860" height="1064" alt="image" src="https://github.com/user-attachments/assets/fb38a11b-cf51-4b6c-9638-99ca6ca35811" />
+
+Network Path Analyzer:
+
+<img width="1912" height="868" alt="image" src="https://github.com/user-attachments/assets/02d3e222-0d60-4cf7-a0f6-6368608806e3" />
+
+Forward path:
+
+<img width="1917" height="1050" alt="image" src="https://github.com/user-attachments/assets/35d36f05-558a-4dda-a3cd-be16e73b4758" />
+
+<img width="1913" height="1068" alt="image" src="https://github.com/user-attachments/assets/cf5dd310-bb13-44d1-806c-d58e6a55265f" />
+
+Backward Path:
+
+<img width="1904" height="841" alt="image" src="https://github.com/user-attachments/assets/7886de59-4e15-46e8-8cf7-b2e52729129a" />
+
+<img width="1912" height="849" alt="image" src="https://github.com/user-attachments/assets/5e704837-afe2-4b9c-b80d-4d402ce3dd1f" />
+
+<img width="1919" height="1073" alt="image" src="https://github.com/user-attachments/assets/143dc6ae-4742-40c4-9185-f86e7be65657" />
 
