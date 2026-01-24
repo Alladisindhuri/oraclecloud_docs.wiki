@@ -14,7 +14,7 @@ This approach enables secure, controlled, and scalable inter-spoke communication
 
 <img width="1791" height="836" alt="image" src="https://github.com/user-attachments/assets/8262be5a-93de-4927-8609-c8bff181e35f" />
 
-2. Navigate to Netwroks, virtual cloud networks. Click on Skillup_network_compartment. Click on VCN.
+2. Navigate to Networks, virtual cloud networks. Click on Skillup_network_compartment. Click on VCN.
 
 <img width="1917" height="844" alt="image" src="https://github.com/user-attachments/assets/d0c56cd1-4d9a-412a-af4b-8656b95c331f" />
 
