@@ -13,6 +13,13 @@ Flip App Server:
 
 <img width="1860" height="1064" alt="image" src="https://github.com/user-attachments/assets/fb38a11b-cf51-4b6c-9638-99ca6ca35811" />
 
+Skillup APP Server:
+
+<img width="1800" height="859" alt="image" src="https://github.com/user-attachments/assets/a3f1ced6-3408-42c4-9ac1-879c8e736198" />
+
+<img width="1908" height="861" alt="image" src="https://github.com/user-attachments/assets/deb19672-fb61-42aa-9cde-024eaa33a3b7" />
+
+
 Network Path Analyzer:
 
 <img width="1912" height="868" alt="image" src="https://github.com/user-attachments/assets/02d3e222-0d60-4cf7-a0f6-6368608806e3" />
