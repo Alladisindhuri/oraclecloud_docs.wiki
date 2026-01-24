@@ -1,6 +1,14 @@
-## Configure Route table in both Spokes:
+# Flip VCN to SKill VCN connectivity
+## Objective 
+The objective is to establish private connectivity between the Flip and Skillup spoke subnets through a centralized Hub VCN using an OCI Dynamic Routing Gateway (DRG).
 
-## Configure Route from Skillup app to Flip App:
+This connectivity is achieved by configuring custom route rules in the Flip and Skillup application subnet route tables to forward inter-spoke traffic to the DRG via the Hub, and by defining appropriate security list rules to permit only the required traffic between the two spoke subnets.
+
+This approach enables secure, controlled, and scalable inter-spoke communication while maintaining centralized routing and security management through the Hub.
+
+## Configure Route table in both Spokes
+
+### Configure Route from Skillup app to Flip App
 
 1. Login to OCI
 
@@ -23,7 +31,7 @@
 <img width="1919" height="702" alt="image" src="https://github.com/user-attachments/assets/8022d7d3-0d80-46c1-80a4-92e43ef10ca9" />
 
 
-## Configure Route  to allow traffic from Flip_app to Skillup_app.
+###  Configure Route  to allow traffic from Flip_app to Skillup_app.
 
 1. Click on Flip_network_compartment. Click on VCN.
 
@@ -38,9 +46,9 @@
 <img width="1903" height="796" alt="image" src="https://github.com/user-attachments/assets/1050f572-d85c-47f3-aef0-021b91aea825" />
 
 
-Security Lists:
+## Configure Security Lists in both spokes:
 
-Flip APP Security List:
+### Flip APP Security List:
 
 1. Allows only traffic from Hub.
 
@@ -55,7 +63,7 @@ Flip APP Security List:
 <img width="1901" height="945" alt="image" src="https://github.com/user-attachments/assets/265c9adc-42bd-47d7-872f-73d742f3f981" />
 
 
-Skillup APP Security List:
+### Skillup APP Security List:
 
 1. Allows only traffic from Hub.
 
