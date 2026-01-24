@@ -108,3 +108,34 @@ Backward Path:
 
 <img width="1919" height="1073" alt="image" src="https://github.com/user-attachments/assets/143dc6ae-4742-40c4-9185-f86e7be65657" />
 
+Gateways in Flip:
+
+Flip App has two gateways.
+1. Internet Gateway.
+2. DRG attachment.
+
+<img width="1915" height="881" alt="image" src="https://github.com/user-attachments/assets/fc9bfa68-c106-4fec-846b-d23ad3e10ade" />
+
+<img width="1873" height="615" alt="image" src="https://github.com/user-attachments/assets/7d62af37-c82b-47a3-852a-1db3d6052f64" />
+
+Network Visualizer:
+Shows Flip VCN has internet Gateway.
+
+<img width="1884" height="1045" alt="image" src="https://github.com/user-attachments/assets/b389cc63-740f-4d62-89c7-96d2db73448d" />
+
+
+Since we are following Hub and Spoke model. Traffic(even internet) should come to flip through HUB.
+
+So remove internet Gateway from Flip VCN.
+
+<img width="1912" height="990" alt="image" src="https://github.com/user-attachments/assets/a9b2641d-2bde-42b6-850b-06d5af7ee0e1" />
+
+<img width="1882" height="966" alt="image" src="https://github.com/user-attachments/assets/e6907266-8b7c-41af-bec1-c5d6bd12f8f3" />
+
+<img width="1919" height="873" alt="image" src="https://github.com/user-attachments/assets/ce2c46d0-39fb-4c8e-b775-c0ace4a945ef" />
+
+Network Visualizer:
+
+<img width="1885" height="839" alt="image" src="https://github.com/user-attachments/assets/6f96a5cb-9925-4a32-836f-8fbb3b443da5" />
+
+
