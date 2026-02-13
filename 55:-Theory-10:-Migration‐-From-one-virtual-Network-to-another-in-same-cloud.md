@@ -68,15 +68,15 @@ New environment should be fully ready before moving workloads.
 
 Always migrate lower environments first.
 
-Migration Order
+> Migration Order
 
-Dev
+* Dev
 
-QA
+* QA
 
-UAT
+* UAT
 
-Production
+* Production
 
 Never start with production.
 
@@ -98,11 +98,11 @@ The goal is to remove old infrastructure without impacting active workloads runn
  
 ### QA Migration
 
-Run test cases
+* Run test cases
 
-Performance testing
+* Performance testing
 
-Integration testing
+* Integration testing
 
 Note: Decomission after stabilization period.
 
@@ -195,51 +195,51 @@ After Migration
 ✔ Confirm traffic flow
 ✔ Validate user access
 
-Phase 6 — Rollback Plan (Mandatory)
+## Phase 6 — Rollback Plan (Mandatory)
 
 Always keep rollback ready:
 
 If failure:
 
-Route traffic back
+* Route traffic back
 
-Restore backups
+* Restore backups
 
-Use old network
+* Use old network
 
 Rollback must be fast.
 
-Phase 7 — Post Migration Cleanup
+### Phase 7 — Post Migration Cleanup
 
-After stability:
+## After stability:
 
-Remove unused resources
+* Remove unused resources
 
-Update documentation
+* Update documentation
 
-Update automation scripts
+* Update automation scripts
 
-Update network diagrams
+* Update network diagrams
 
-Real-World Production Safety Rules
+* Real-World Production Safety Rules
 
 Never:
 
-Change network during peak hours
+* Change network during peak hours
 
-Migrate DB without sync
+* Migrate DB without sync
 
-Migrate without rollback
+* Migrate without rollback
 
-Change DNS blindly
+* Change DNS blindly
 
 Always:
 
-Test in lower env first
+* Test in lower env first
 
-Monitor traffic live
+* Monitor traffic live
 
-Keep rollback option
+* Keep rollback option
 
 # Old Virtual Network Decommissioning Procedure
 
