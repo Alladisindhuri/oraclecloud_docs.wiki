@@ -1,4 +1,6 @@
-# Create a Security List Policy which allow  1. OCI - incoming traffic from 172.16.0.0/16 on port 8080/TCP excluding 172.16.1.0/24
+# Create a firewall rule with execption in CIDR range.
+
+Create a Security List Policy which allow  1. OCI - incoming traffic from 172.16.0.0/16 on port 8080/TCP excluding 172.16.1.0/24
 
 ## Key Considerations in OCI
 
