@@ -1,4 +1,4 @@
-# Tenant and difference between Region vs AZ vs FD
+# Tenant and difference between Region vs AD vs FD
 
 ## 1) Tenancy
 
