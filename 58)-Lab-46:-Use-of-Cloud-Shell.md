@@ -101,3 +101,16 @@ $ oci iam availability-domain list
 ```
 
 <img width="1131" height="426" alt="image" src="https://github.com/user-attachments/assets/34ca9cb7-dd4e-424a-807d-d610f2c28214" />
+
+To get the list of compartments
+
+```
+oci iam compartment list \
+--compartment-id-in-subtree true \
+--all \
+--query "data[?\"lifecycle-state\"=='ACTIVE'].{Name:name,Status:\"lifecycle-state\",OCID:id}" \
+--output table
+
+```
+
+<img width="1916" height="809" alt="image" src="https://github.com/user-attachments/assets/6424ad55-bcd5-4e01-8c19-38268fb14e9e" />
