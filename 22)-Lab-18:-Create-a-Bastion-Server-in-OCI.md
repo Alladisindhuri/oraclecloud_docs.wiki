@@ -2,6 +2,22 @@
 A Bastion server (jump host) in OCI provides secure, controlled access to private compute instances without exposing them to the public internet.
 Below are the recommended steps to create a Bastion host using OCI best practices.
 
+Instance Shape:
+Shape is combination of Memory, CPU, Processor.
+
+Instance Image:
+image contains:
+
+* Operating System (Linux / Windows)
+
+* Pre-installed packages
+
+* Configuration settings
+
+* Boot volume template
+
+Think of it like a blueprint for your server.
+
 ##Steps to Create a Bastion Server in OCI
 
 1. Login to OCI. Click on Identity and Security. Click on Compartments. (perform Step 1 & 2 only if you don't have a serperate compartment for bastion server.)
