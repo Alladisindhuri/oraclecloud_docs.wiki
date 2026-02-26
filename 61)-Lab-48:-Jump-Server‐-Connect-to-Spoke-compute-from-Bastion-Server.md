@@ -107,7 +107,7 @@ To paste right click. Now to escape from edit mode. Hit esc button. (make sure n
 * Execute the below command to see list of files in keys dir.
 
 ```
-la -lrth
+ls -lrth
 ```
 <img width="1905" height="1016" alt="image" src="https://github.com/user-attachments/assets/761c6a82-be05-415a-972c-ebf5c77f8573" />
 
@@ -129,13 +129,17 @@ Again execute ls -lrth
 
 * The command to jump from bastion to any spoke server or any server.
 ```
-ssh -i /root/keys/pemkey.pem username@<server-private-ip>
+ssh -i /root/keys/filename.pem username@<server-private-ip>
 ```
+Note: in above command use PrivateKey file name instead of filename.
 username is opc for linux
 eg:
 
 ```
-ssh -i locationpfflipkey.pem opc@10.0.1.25
+ssh -i locationOfFile.pem username@<Server-pvt-ip>
+```
+```
+ssh -i /root/keys/privateKey.pem opc@10.0.1.25
 ```
 
 <img width="1880" height="1004" alt="image" src="https://github.com/user-attachments/assets/c25a0bb9-06e6-4529-b03b-76cdf886f0c5" />
