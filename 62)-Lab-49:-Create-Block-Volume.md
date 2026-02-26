@@ -271,34 +271,6 @@ In the last line add the following command
 
 <img width="1004" height="1014" alt="image" src="https://github.com/user-attachments/assets/5dd4781a-8c7c-44d5-85fa-07f6bfdba19f" />
 
+8. I login in to the session again and connected to flip-server through bastion server. Executed df -h, it is showing the block volume
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+<img width="799" height="379" alt="image" src="https://github.com/user-attachments/assets/bca6c239-32bc-4de3-b47a-3363093ff394" />
