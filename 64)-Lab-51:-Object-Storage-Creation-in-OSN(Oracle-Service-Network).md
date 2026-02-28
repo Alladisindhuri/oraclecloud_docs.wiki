@@ -89,8 +89,31 @@ URL: https://objectstorage.us-ashburn-1.oraclecloud.com/p/mVIvCP2xLwhHxZU7UcDotp
 5. Please add reuired IAM policies for service object storage to manage object storage for that compartment.
 
 <img width="1910" height="851" alt="image" src="https://github.com/user-attachments/assets/1f15741e-64ab-414f-b1b2-d230ff313b47" />
+<img width="1891" height="822" alt="image" src="https://github.com/user-attachments/assets/fb437725-e8e1-4ea8-b921-1af5aeae9134" />
+<img width="1919" height="657" alt="image" src="https://github.com/user-attachments/assets/eae20aba-3620-4e75-82fc-70ce5666f04f" />
 
-6. 
+6. Click on create rule.
+
+<img width="1913" height="832" alt="image" src="https://github.com/user-attachments/assets/22366006-475b-4b6a-b551-f4f3fd26c29d" />
+
+7. Creating rule for Archive.
+
+<img width="1915" height="861" alt="image" src="https://github.com/user-attachments/assets/23888fb1-b970-4d12-9a37-b4a7a2b42c88" />
+<img width="1915" height="856" alt="image" src="https://github.com/user-attachments/assets/200fbb51-e6d8-4f22-a5af-73a8aa66c01e" />
+
+## Retention Rules
+
+1. If you have active retention rules, you can’t update, overwrite, or delete objects and their metadata, or delete buckets, until the retention duration expires, or the retention rule is deleted.
+2. Click on create rule.
+<img width="1916" height="859" alt="image" src="https://github.com/user-attachments/assets/5ee434a9-a31c-459c-9b2a-992073ba764c" />
+
+3.If we select time-bound for that period we cannot not nodilfy the object. If we select indefinite, then we cannot modify it unless we delete the rule.
+4.If we enable lock we cannot delete the rule or decrease the retension time period. We can only extend the period. If indefinite is selected and lock is enabled then we cannot modify the object. If we want to delete the retension rule, all the objects in the bucket should be deleted.
+
+<img width="1914" height="854" alt="image" src="https://github.com/user-attachments/assets/1febe09f-695a-4ea6-9084-1066fdde0226" />
+
+
+ 
 
 
  
