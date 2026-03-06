@@ -195,8 +195,26 @@ cat config
 
 * Now we need to upload the public in console.
 
-* Get the public key. cat filename
+* Get the public key. cat filename. Copy the key.
 
 <img width="1868" height="1017" alt="image" src="https://github.com/user-attachments/assets/dd26046a-bff7-4d0b-aec6-e62093e8c4f2" />
 
+* Go to Console. Identidy-> domains-> users-> API key-> Add API key
+
+<img width="1919" height="870" alt="image" src="https://github.com/user-attachments/assets/2950129f-007c-421e-8a05-e7b7ff782cc1" />
+
+<img width="1918" height="1027" alt="image" src="https://github.com/user-attachments/assets/01cd5a2c-2da1-4e11-ab22-68446166fdd8" />
+
+<img width="1899" height="1019" alt="image" src="https://github.com/user-attachments/assets/1bc68e41-54aa-4c09-a98e-61a36bdaf5a4" />
+* Again execute the OCI CLI command to transfer the data from app server to object storage
+<img width="1905" height="1021" alt="image" src="https://github.com/user-attachments/assets/f290260b-4b13-4694-9b3e-3f7bab7ea710" />
+
+
+<img width="1919" height="876" alt="image" src="https://github.com/user-attachments/assets/9cc3dd38-b7ae-4ce3-bd69-57ba629f8ba2" />
+
+
+Doubt:
+<img width="1919" height="948" alt="image" src="https://github.com/user-attachments/assets/08c90b4d-bf95-4c7e-83f0-cf2aec21bbee" />
+
+how is the obj storage commnad successful
 
