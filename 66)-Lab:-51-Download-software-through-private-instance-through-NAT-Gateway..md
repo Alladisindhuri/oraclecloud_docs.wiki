@@ -173,3 +173,23 @@ Doubt:
 <img width="1919" height="948" alt="image" src="https://github.com/user-attachments/assets/08c90b4d-bf95-4c7e-83f0-cf2aec21bbee" />
 
 how is the obj storage commnad successful without creating service Gateway.
+
+
+troubleshooting issue:
+
+Without service gateway, Application files were successfully uploaded in Object storage. 
+
+1) Issue 1: Flip VCn is public(accidently declared as public. But no Ip IP for the istance. Need to look how a private instance in a subnet(though Subnet is public) uploads successfully without Servicenow gateway
+
+possibility: NatGateway is configured for flip vcn and custom route of flip has route rule for Nat gateway to CIDR 0.0.0.0/0
+
+<img width="1916" height="747" alt="image" src="https://github.com/user-attachments/assets/9dab4e1c-fefe-4439-88c6-d9876b1abe70" />
+
+Analysis:
+
+1. Lets change the CIDR range in route rules from 0.0.0.0/0 to 172.16.0.0/29
+
+<img width="1919" height="841" alt="image" src="https://github.com/user-attachments/assets/8a6cc78a-3b43-4f36-9cc8-80c3e0965e62" />
+
+2. 
+
