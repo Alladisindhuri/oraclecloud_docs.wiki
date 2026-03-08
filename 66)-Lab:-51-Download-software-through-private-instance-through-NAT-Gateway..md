@@ -191,5 +191,26 @@ Analysis:
 
 <img width="1919" height="841" alt="image" src="https://github.com/user-attachments/assets/8a6cc78a-3b43-4f36-9cc8-80c3e0965e62" />
 
-2. 
+2. Now in flip server, lets create another dir and create test files in it. Now Zip that folder.
 
+<img width="794" height="500" alt="image" src="https://github.com/user-attachments/assets/9741b1ad-89b4-4694-a863-89c3bc996f85" />
+
+<img width="882" height="1017" alt="image" src="https://github.com/user-attachments/assets/f8612a89-e146-4bbb-86cf-05083f2efdad" />
+
+<img width="1891" height="678" alt="image" src="https://github.com/user-attachments/assets/2636d1af-a468-4f7e-b758-4766a778a2b7" />
+
+3.  From above screenshot we can understand that the instance is unable to reach the Object storage.
+
+As we have changed the Nat Gateway CIDR range in flip server route table. So the object storage cannot reached by flip server.
+
+<img width="1915" height="867" alt="image" src="https://github.com/user-attachments/assets/9b4045ea-6053-4bcc-a106-af1139359d74" />
+
+4. Again Update the Route rule in Flip Server to 0.0.0.0/0. 
+
+<img width="1916" height="960" alt="image" src="https://github.com/user-attachments/assets/6f470324-8885-4df6-83bb-5fabd2785ede" />
+
+<img width="1907" height="1025" alt="image" src="https://github.com/user-attachments/assets/6140ecdd-1ff4-4db5-ba71-ccbebe9536c5" />
+
+<img width="1919" height="1019" alt="image" src="https://github.com/user-attachments/assets/16f6857d-bf65-4d85-83ff-2477c01ec6fa" />
+
+So through Nat Gateway the instance is connecting to object storage.
