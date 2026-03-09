@@ -125,3 +125,4 @@ systemctl restart firewalld
 
 <img width="1914" height="1006" alt="image" src="https://github.com/user-attachments/assets/afaf68c6-1770-43fe-8fe9-d4d9f94d6160" />
 
+Application opened successfully.
