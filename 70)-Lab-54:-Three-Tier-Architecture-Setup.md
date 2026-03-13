@@ -4,21 +4,221 @@
 
 <img width="908" height="813" alt="image" src="https://github.com/user-attachments/assets/1e231c56-c338-47fc-b7f5-d6dfb0895e33" />
 
-Security Lists:
-For Flip_VCN, we need to create Internet Gateway and we need to attach it to the web subnet Route table.
-Flip_Web_Subnet:
+Flip_Web_subnet:
 
+<img width="1919" height="876" alt="image" src="https://github.com/user-attachments/assets/0a483df3-8feb-400b-91f2-7bffde72ce3c" />
 
+<img width="1918" height="848" alt="image" src="https://github.com/user-attachments/assets/bd89c874-e5b2-48e1-b3c7-95dd04ac5377" />
+
+Configure the Flip_web_subnet, Add required gateways, Route Rules, Firewall rules in Security List.
+
+Gateway:
+
+For Flip_VCN, we need to create Internet Gateway.
+
+<img width="1919" height="874" alt="image" src="https://github.com/user-attachments/assets/687a2c62-088c-425a-a2eb-9bbf76fa1f57" />
+
+<img width="1914" height="871" alt="image" src="https://github.com/user-attachments/assets/eb15ee05-8fbe-4bcd-be3c-867afda372dd" />
+
+<img width="1918" height="872" alt="image" src="https://github.com/user-attachments/assets/d0374d27-0d70-4e2c-8789-8b04463e516d" />
+
+Flip_Web_RT:
+
+Click on the Web Route Table and add rules for the internet gateway.
+
+<img width="1908" height="860" alt="image" src="https://github.com/user-attachments/assets/6cf7d2cd-59f0-4f49-8e56-f2de6b9f8a2c" />
+
+<img width="1905" height="870" alt="image" src="https://github.com/user-attachments/assets/09584b46-bd8a-43af-b9bf-6e20949388ce" />
+
+<img width="1914" height="865" alt="image" src="https://github.com/user-attachments/assets/6b541dbb-8a8e-44b4-b106-0d97303500fa" />
+
+<img width="1917" height="884" alt="image" src="https://github.com/user-attachments/assets/5cc659ba-1304-4f41-aa79-e046c1fd83ca" />
+
+Flip_Web_Subnet_Security list:
+
+Web security list is public security list and it has Internet Gateway. So in Web_SL we allow 0.0.0.0/0 in ingress on port 80 (beacuse traffic comes from internet).
+
+<img width="1911" height="887" alt="image" src="https://github.com/user-attachments/assets/6a610a9e-e3aa-44aa-8197-753bf838b7fe" />
+
+<img width="1915" height="875" alt="image" src="https://github.com/user-attachments/assets/ae4b39fa-3d0a-45dc-9610-a7653de25ee8" />
+
+<img width="1898" height="870" alt="image" src="https://github.com/user-attachments/assets/b1d2e538-3ec9-49f0-bc99-f15ad93131e3" />
+
+Add Egress rule in Flip_Web_SL, add rule to allow traffic to reach to APP Subnet.
+
+<img width="1919" height="870" alt="image" src="https://github.com/user-attachments/assets/19bc1294-f9bc-4110-a17e-7ee2fe688c71" />
+
+<img width="1916" height="868" alt="image" src="https://github.com/user-attachments/assets/a6d8ffa9-f2a3-4b9c-9225-cb94acb617bb" />
 
 Flip_APP_Subnet:
 
+Flip_APP_Subnet_SL:
+
+<img width="1917" height="877" alt="image" src="https://github.com/user-attachments/assets/baa74961-7e49-431d-8cb4-003f73c7d8fa" />
+
+<img width="1915" height="864" alt="image" src="https://github.com/user-attachments/assets/6f6e70e8-35f9-4dca-96df-86bbbb8cc1a4" />
+
 * From Flip_APP_Subnet SL egress, the traffic goes to DB. So we should make sure the traffic is allowed out the subnet. Here in APP subnet Egress we are allowing all traffic, 0.0.0.0/0.
 
-<img width="1919" height="863" alt="image" src="https://github.com/user-attachments/assets/8a2cc787-1168-4bd8-9f58-9fb3db08b845" />
-<img width="1917" height="827" alt="image" src="https://github.com/user-attachments/assets/3f163929-b552-43ae-a025-7dd3a800629d" />
 <img width="1918" height="866" alt="image" src="https://github.com/user-attachments/assets/e5839ce8-b151-4a8d-be94-d289fecb6c3c" />
 
+In Ingress we need to allow traffic from Web Subnet and DB Subnet. So add ingress rules.
+
+<img width="1919" height="865" alt="image" src="https://github.com/user-attachments/assets/0edf8f21-c3b2-4514-835f-efef8c833c56" />
+
 Flip DB Subnet:
+<img width="1915" height="967" alt="image" src="https://github.com/user-attachments/assets/6a2f024b-a910-410b-a912-b2a1f9aae0b7" />
+
+<img width="1727" height="899" alt="image" src="https://github.com/user-attachments/assets/c6073cc4-0e3e-4d45-8a0b-20bdc42e637d" />
+
+Add ingress to allow traffic from App_Subnet and Allow all traffic to out of the db_subnet.
 
 <img width="1916" height="870" alt="image" src="https://github.com/user-attachments/assets/5655e5b6-efe1-465b-ae58-6309cb16b449" />
+
 <img width="1919" height="869" alt="image" src="https://github.com/user-attachments/assets/105c8491-b6ed-43da-88b8-85950f937841" />
+
+## Load Balancer
+
+* A load balancer distributes incoming client traffic across multiple backend servers to ensure high availability, scalability, and fault tolerance.
+
+* In a three-tier architecture, the load balancer is placed in the web tier and receives traffic from the internet. It forwards requests to multiple web servers, which then communicate with the application tier, and finally the database tier. If any server fails, the load balancer automatically redirects traffic to healthy servers, ensuring uninterrupted service.
+
+Why Load Balancer and Web Tier are Introduced
+
+* In a two-tier architecture, the application servers directly communicate with the internet. To enable this communication, the application subnet must be configured as a public subnet and connected to an Internet Gateway.
+
+* However, exposing application servers directly to the internet creates security risks, since the backend servers become publicly accessible.
+
+* To address this problem, the architecture is extended to a three-tier model by introducing a Web Tier in front of the Application Tier.
+
+In this design:
+
+The Web Tier is placed in a public subnet.
+
+* A Load Balancer is deployed in the Web Tier with a public IP address.
+
+* The Application Tier and Database Tier remain in private subnets.
+
+* The Load Balancer acts as the entry point for internet traffic. It receives requests from users on the internet and forwards them to the backend application servers located in the private subnet.
+
+* This approach ensures that only the Load Balancer is exposed to the internet, while the application servers remain protected inside the private network.
+
+Without a load balancer:
+
+* All traffic goes to one server
+
+* If that server fails → application becomes unavailable
+
+* Server may become overloaded
+
+With a load balancer:
+
+* Traffic is distributed across multiple servers
+
+* If one server fails → traffic goes to other healthy servers
+
+* Application remains available and scalable
+
+
+
+## Load Balancer Policies
+
+### Weighted Round Robin
+* Weighted Round Robin (WRR) is a load balancing algorithm used to distribute incoming requests across multiple backend servers based on assigned weights.
+
+* Unlike the normal Round Robin method where every server receives an equal number of requests, Weighted Round Robin assigns more requests to servers with higher capacity.
+
+#### Why Weighted Round Robin is Needed
+
+* In real environments, backend servers may not have the same capacity. For example:
+
+* Some servers may have more CPU and memory
+
+* Some servers may have lower capacity
+
+* If normal round robin is used, all servers receive equal traffic, which can overload weaker servers.
+
+* Weighted Round Robin solves this by sending more traffic to stronger servers and less traffic to weaker servers.
+
+### IP Hash
+* IP Hash is a load balancing algorithm where the client’s IP address is used to determine which backend server will handle the request.
+
+* The load balancer applies a hashing function on the client IP address and maps the request to a specific backend server.
+
+* This ensures that requests from the same client IP are always directed to the same server.
+
+#### Why IP Hash is Used
+
+Some applications require session persistence (sticky sessions).
+
+For example:
+
+* User login sessions
+
+* Shopping cart data
+
+* Session-based applications
+
+* If requests from the same user go to different servers, the session data may be lost unless session sharing is implemented.
+
+* IP Hash solves this problem by consistently sending the same client to the same backend server.
+
+#### How It Works
+
+* The load balancer takes the client IP address.
+
+* A hash function is applied.
+
+* The result determines which backend server will handle the request.
+
+Example formula (conceptually):
+
+Server Index = Hash(Client IP) % Number of Servers
+
+### Least Connections
+* Least Connections is a load balancing algorithm that directs incoming requests to the backend server with the fewest active connections.
+
+* Instead of distributing requests equally, the load balancer dynamically checks how many connections each server is currently handling and sends the new request to the least busy server.
+
+#### Why Least Connections is Used
+
+* In real-world environments, different requests may take different processing times. Some requests may finish quickly, while others may keep a connection open for longer.
+
+* If a simple Round Robin algorithm is used, a server that is already busy might still receive more requests.
+
+* The Least Connections algorithm prevents this by always sending traffic to the server with the lowest number of active connections.
+
+#### How It Works
+
+* The load balancer monitors active connections on each server.
+
+* When a new request arrives, it checks which server has the least number of active connections.
+
+* The request is forwarded to that server.
+
+### Stpes to Create Load Balancer
+
+* In Flip_Network Compartment, Click on Load balancers.
+
+<img width="1890" height="1040" alt="image" src="https://github.com/user-attachments/assets/3033e9fe-4809-45d6-b00f-e51273d36dcc" />
+
+* Click on Load balancer in Manage Load Balancer. 
+
+<img width="1900" height="859" alt="image" src="https://github.com/user-attachments/assets/2692b1c8-f0a6-431c-a758-2858a6d92c8a" />
+
+<img width="1911" height="870" alt="image" src="https://github.com/user-attachments/assets/2d1e7cc9-0784-4def-86b2-a8f92ff14b53" />
+
+* Click on Create Load Balancer. Give Name and select the vcn and subnet.
+
+<img width="1918" height="871" alt="image" src="https://github.com/user-attachments/assets/b02bcb63-05e5-414a-8a84-a195190911c8" />
+
+<img width="1915" height="864" alt="image" src="https://github.com/user-attachments/assets/0db5037a-ed28-430f-9b5a-40e00cb3626f" />
+
+* Bandwidth is the Bandwidth of internet.
+
+<img width="1908" height="839" alt="image" src="https://github.com/user-attachments/assets/8b2e4b08-aa07-435c-b59b-646f00a81b12" />
+
+* Select Load balancer policies, mostly select weighted round robin.
+<img width="1917" height="840" alt="image" src="https://github.com/user-attachments/assets/5371ba40-fac9-4c7d-8b2c-01be6a1a62e3" />
+
+
