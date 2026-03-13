@@ -196,6 +196,23 @@ Server Index = Hash(Client IP) % Number of Servers
 
 * The request is forwarded to that server.
 
+## Listener
+A Listener is a component of a load balancer that checks for incoming client traffic on a specific protocol and port, and forwards that traffic to a backend set.
+
+In simple terms, a listener waits for requests from clients and decides where those requests should be sent.
+
+In Oracle Cloud Infrastructure Load Balancer, a listener connects client traffic to the appropriate backend servers through a backend set.
+
+How a Listener Works
+
+A client sends a request to the Load Balancer IP address.
+
+The Listener receives the request on a specific port and protocol.
+
+The Listener forwards the request to the configured backend set.
+
+The backend set distributes the request to backend servers.
+
 ### Stpes to Create Load Balancer
 
 * In Flip_Network Compartment, Click on Load balancers.
@@ -219,6 +236,38 @@ Server Index = Hash(Client IP) % Number of Servers
 <img width="1908" height="839" alt="image" src="https://github.com/user-attachments/assets/8b2e4b08-aa07-435c-b59b-646f00a81b12" />
 
 * Select Load balancer policies, mostly select weighted round robin.
+
 <img width="1917" height="840" alt="image" src="https://github.com/user-attachments/assets/5371ba40-fac9-4c7d-8b2c-01be6a1a62e3" />
+
+* Select protocol and port in Health check policy.
+
+<img width="1911" height="873" alt="image" src="https://github.com/user-attachments/assets/18cc613c-012e-4df5-8ef6-505c403642e3" />
+
+* In Security List, always select manual.
+
+<img width="1919" height="876" alt="image" src="https://github.com/user-attachments/assets/4ee97d69-663d-4830-b75e-6c53a76c721e" />
+
+<img width="1911" height="856" alt="image" src="https://github.com/user-attachments/assets/0a38b2d1-a08d-4447-8841-45220e86cd04" />
+
+* Enable logging, Select compartment, Give proper name. Select retention as three months for prod and one month for non-prod.
+
+<img width="1916" height="865" alt="image" src="https://github.com/user-attachments/assets/31aecec6-d355-46e6-93c1-0e8601cf4090" />
+
+* Click on Next.
+
+<img width="1919" height="873" alt="image" src="https://github.com/user-attachments/assets/3d551025-4fd5-4e62-907e-3abe8285d13e" />
+
+<img width="1919" height="864" alt="image" src="https://github.com/user-attachments/assets/21a78e44-71dc-4e05-ae78-2349ee6cd63e" />
+
+<img width="1911" height="872" alt="image" src="https://github.com/user-attachments/assets/a83f7d0c-963c-4049-bc65-c8ef7462f7e4" />
+
+<img width="1911" height="851" alt="image" src="https://github.com/user-attachments/assets/6ec22237-4849-4c06-89a8-e8055166af20" />
+
+* After creating it will create and show the health of Load Balancer.
+
+<img width="1917" height="866" alt="image" src="https://github.com/user-attachments/assets/498c8e29-3c40-4047-a091-a9294bb7c150" />
+
+Trouble shoot:
+Validated all the things. The load balancer is in critical because I am assuming that while creating backend sets, i have not attached any instances because there are no instances in the Flip compute and Storage. First lets create the Server and then check the health.
 
 
