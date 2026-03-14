@@ -297,3 +297,40 @@ Validated all the things. The load balancer is in critical because I am assuming
 
 <img width="1901" height="968" alt="image" src="https://github.com/user-attachments/assets/36d6c1ce-39fe-4852-a58e-ffcb4825384e" />
 
+## High Availability Application
+1. Create another instance and add it to the back end set. Install Application and open firewalls in the server to make the connection working.
+
+<img width="1918" height="865" alt="image" src="https://github.com/user-attachments/assets/45e3bcd8-78a4-4a4f-9f99-5bc44d9340ed" />
+<img width="1916" height="826" alt="image" src="https://github.com/user-attachments/assets/d0dce085-59c1-4eed-9754-37d79529d025" />
+<img width="1912" height="805" alt="image" src="https://github.com/user-attachments/assets/2b08c8de-a0a2-4359-8552-0082168710b5" />
+
+2. Install the application and open the firewalls.
+
+Installed app in server2 and opened firewalls. the health is ok in load balancer. Flip-server is stopped, so the health is critical.
+
+<img width="1918" height="831" alt="image" src="https://github.com/user-attachments/assets/89b515f7-e3c7-4b8d-88c5-2afc1ef90cfc" />
+
+<img width="1919" height="532" alt="image" src="https://github.com/user-attachments/assets/8c84915d-579e-4ded-bc2f-53ac0ba3afbc" />
+
+<img width="1917" height="963" alt="image" src="https://github.com/user-attachments/assets/fdcad50c-59ff-4560-9157-cf3d66eb87a7" />
+
+* Start server and check load balancer health
+
+<img width="1912" height="662" alt="image" src="https://github.com/user-attachments/assets/2cebd1b0-8b3b-4b68-b156-c0b5c4384f96" />
+
+<img width="1916" height="813" alt="image" src="https://github.com/user-attachments/assets/b6dc6cc4-21f0-40b1-a96d-aa27d5e44db9" />
+
+## Lets edit listner port to check the load balancer health/error.
+
+<img width="1916" height="873" alt="image" src="https://github.com/user-attachments/assets/9cb13c6e-adc9-42b1-9e6d-434b75ba8ee4" />
+
+<img width="1913" height="796" alt="image" src="https://github.com/user-attachments/assets/f55704ae-4d88-4a05-9a0c-a309d812baae" />
+
+* I refreshed the load balancer health. It is showing health as ok. But when i opened the application in browser it is throwing error.
+
+<img width="1908" height="966" alt="image" src="https://github.com/user-attachments/assets/14aa1c01-963f-43e1-8998-929a1aff1f4d" />
+
+<img width="1917" height="872" alt="image" src="https://github.com/user-attachments/assets/c7a95d82-9537-44fa-97ea-f250b3f0e2db" />
+
+
+
