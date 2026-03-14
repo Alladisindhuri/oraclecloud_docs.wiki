@@ -267,7 +267,33 @@ The backend set distributes the request to backend servers.
 
 <img width="1917" height="866" alt="image" src="https://github.com/user-attachments/assets/498c8e29-3c40-4047-a091-a9294bb7c150" />
 
-Trouble shoot:
+### Troubleshoot
+
 Validated all the things. The load balancer is in critical because I am assuming that while creating backend sets, i have not attached any instances because there are no instances in the Flip compute and Storage. First lets create the Server and then check the health.
 
+### Create Instance:
+
+<img width="1246" height="773" alt="image" src="https://github.com/user-attachments/assets/f84b2725-c477-4de6-ab81-0ce0731db249" />
+<img width="1912" height="876" alt="image" src="https://github.com/user-attachments/assets/af491a16-954e-4d45-a042-cfe8dcbf31ea" />
+<img width="1641" height="993" alt="image" src="https://github.com/user-attachments/assets/b79bfb1a-588b-404f-b8ac-11cc23f0dd15" />
+
+* Go to the back end set of the load balancer and add instance.
+
+<img width="1907" height="836" alt="image" src="https://github.com/user-attachments/assets/39f1e746-d7d4-454f-a506-583fe9e23667" />
+<img width="1918" height="801" alt="image" src="https://github.com/user-attachments/assets/c623c861-aaeb-451f-8dc9-e05634630502" />
+<img width="1919" height="757" alt="image" src="https://github.com/user-attachments/assets/a8733749-a55b-48c9-bfc0-5f4341b24942" />
+
+* Select the compartment and the servers. Select Manual Security list. Click on Add.
+
+<img width="1919" height="830" alt="image" src="https://github.com/user-attachments/assets/9527d6a0-f258-4b60-a51d-34baae9cd966" />
+<img width="1919" height="853" alt="image" src="https://github.com/user-attachments/assets/93ca19ef-961a-4ddf-bea7-0ce025a7009e" />
+<img width="1918" height="842" alt="image" src="https://github.com/user-attachments/assets/7e9f8034-f294-4aae-886c-4eb2d1007587" />
+
+* Now login to the server and install Application inside the server. Also check the OS firewall and open port 80. If the OS firewall is not open for port 80 Load balancer health will be critical.
+
+<img width="1918" height="876" alt="image" src="https://github.com/user-attachments/assets/484fb8ff-2a42-46fa-ad0e-1913adf6afba" />
+
+* Open the Application by hitting the public ip of loadbalancer.
+
+<img width="1901" height="968" alt="image" src="https://github.com/user-attachments/assets/36d6c1ce-39fe-4852-a58e-ffcb4825384e" />
 
