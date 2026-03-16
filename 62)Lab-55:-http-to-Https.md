@@ -255,5 +255,10 @@ Click on Advanced and click on proceed.
 
 <img width="1432" height="366" alt="image" src="https://github.com/user-attachments/assets/0489365a-1901-4661-a0d1-fa578c9c9492" />
 
- 
+ ## Verify DNS
+
+1. Open Command prompt in windows. type nslookup DNS.domainname
+
+<img width="1459" height="747" alt="image" src="https://github.com/user-attachments/assets/0ffabdec-207d-4c7a-b85c-b0f4d63bfea8" />
+
 
