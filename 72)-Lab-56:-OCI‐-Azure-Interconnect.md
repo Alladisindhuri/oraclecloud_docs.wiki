@@ -163,3 +163,25 @@ Network Path Analysis:
 
 <img width="1912" height="842" alt="image" src="https://github.com/user-attachments/assets/f4fa94f8-b663-42d9-89f5-c54e32736250" />
 
+Since Azure Ip is not there in OCI tenancy, enable onrem and run analysis.
+<img width="1919" height="873" alt="image" src="https://github.com/user-attachments/assets/7700aa61-7023-40c9-9f5e-a9539f609297" />
+<img width="1919" height="863" alt="image" src="https://github.com/user-attachments/assets/799e49a3-48dc-4c73-bf7d-6b143677ce12" />
+Forward Path:
+<img width="1907" height="1004" alt="image" src="https://github.com/user-attachments/assets/2611f040-f5e0-4431-9e23-e41bbf4c7198" />
+<img width="1914" height="850" alt="image" src="https://github.com/user-attachments/assets/d08125e8-b09b-4019-8bf9-ab755cc54438" />
+<img width="1892" height="873" alt="image" src="https://github.com/user-attachments/assets/f18fb923-2e0f-4551-8f5a-63d4af0fbcdc" />
+Return Path:
+<img width="1911" height="859" alt="image" src="https://github.com/user-attachments/assets/a4228364-0662-4ab5-97cd-0211d5f8544b" />
+
+<img width="1910" height="840" alt="image" src="https://github.com/user-attachments/assets/f1ea85f6-a4ac-47d9-a491-0373c45db65b" />
+<img width="1915" height="874" alt="image" src="https://github.com/user-attachments/assets/96b57b8c-b71e-4f6b-a597-7f30d1024662" />
+<img width="1905" height="972" alt="image" src="https://github.com/user-attachments/assets/af3aefb1-d3cc-4023-ab92-1a06cb83f0d9" />
+
+
+Network Connectivity in Azure:
+
+<img width="1907" height="864" alt="image" src="https://github.com/user-attachments/assets/a8513684-57e4-4ca1-a6c0-64b023ec6ca4" />
+
+<img width="1919" height="766" alt="image" src="https://github.com/user-attachments/assets/6484a844-ca1c-420e-9556-ed5420317828" />
+
+<img width="1244" height="848" alt="image" src="https://github.com/user-attachments/assets/77bdea24-cded-4373-99a4-50dfe11b9ebf" />
