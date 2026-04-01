@@ -35,15 +35,109 @@ Error came because there is not Gateway subnet in  Hub_Vnet.( We need a Dedicate
 <img width="1919" height="717" alt="image" src="https://github.com/user-attachments/assets/e48ace17-02ce-422e-a58e-5e352c469f50" />
 
 ### Express Route Circuits
+1. Click on Express Route Circuits.
 
+<img width="1916" height="876" alt="image" src="https://github.com/user-attachments/assets/746cf77f-88c1-4bd6-a4a1-d8c98ace540f" />
+2. Select Subscription and RG(Hub_Network_RG). Select Redundancy as maximim (Since it is practice selected standard). Enter circuit name, peering location and Provider and then add tags, select Create Review and create.
 
+<img width="1919" height="816" alt="image" src="https://github.com/user-attachments/assets/39ecf533-c804-49f0-a6d0-3dd19f1b4034" />
+<img width="1518" height="865" alt="image" src="https://github.com/user-attachments/assets/c7ad1284-4c38-402e-9b3e-e119ab9bf9bb" />
+<img width="1421" height="862" alt="image" src="https://github.com/user-attachments/assets/e1bf25f0-f08e-495d-ba33-b409fcbc1bf0" />
+<img width="1915" height="907" alt="image" src="https://github.com/user-attachments/assets/17b737af-66da-4025-b436-a2c761d61dc0" />
+<img width="1899" height="858" alt="image" src="https://github.com/user-attachments/assets/452a1135-21c7-4d1a-b8db-46abe0bef236" />
 
+Copy the service Key from Azure OCI Circuit connect and they use it in OCI to create Fast connect.
 ## Steps to Configure OCI
 
 ### Security List
 1. Add Security list rule to allow traffic from Azure
+<img width="1898" height="846" alt="image" src="https://github.com/user-attachments/assets/596abb30-a3ff-4974-abf2-a79dcf534bb7" />
+<img width="1907" height="874" alt="image" src="https://github.com/user-attachments/assets/a22a1846-e048-4ef4-82b0-eae7d3e36788" />
 
-2. 
+2. Route Rules
+
+<img width="1511" height="750" alt="image" src="https://github.com/user-attachments/assets/46a5f0c6-5562-4395-9670-1dd96a277754" />
+<img width="1918" height="726" alt="image" src="https://github.com/user-attachments/assets/cca807f5-c63c-437e-8696-7b866770f8c7" />
 
 ### Gateway(DRG attachment)
+#### Fast Connect
 
+1. Click on Networking and then select Customer Connectivity.
+
+<img width="1916" height="917" alt="image" src="https://github.com/user-attachments/assets/848f367e-139b-4952-90f5-a7f475bf7cf8" />
+
+2. Click on Fast Connect.
+
+<img width="1916" height="735" alt="image" src="https://github.com/user-attachments/assets/e7523c44-149d-4c44-9ea7-9c8bbae6a11e" />
+
+3. Click on Create Fast Connect.
+
+<img width="1915" height="855" alt="image" src="https://github.com/user-attachments/assets/b7c7fad3-ea11-4e47-b31b-230182eea329" />
+
+4. Select Fast Connect Partner. Select Redundant Virtual Circuit( For lab we are selecting Single Virtual Circuit).
+
+<img width="1913" height="873" alt="image" src="https://github.com/user-attachments/assets/ea8425e0-c6fa-4ac3-8d48-03eb89a16278" />
+5. Name, Partner, Enter ServiceKey
+<img width="1850" height="870" alt="image" src="https://github.com/user-attachments/assets/af76d945-9ef9-4f51-8f4a-4dd76b4c499f" />
+
+6. Enter BGP IP Addressess. (Network Team of Data center gives these IPs.
+Border Gateway Protocol (BGP) is a dynamic routing protocol used to automatically share network routes between two networks.
+Why BGP is used in FastConnect 💡
+Automatic route exchange
+Failover support (if one path fails, BGP switches)
+Scalability (no manual route updates)
+Multi-path routing (load sharing)
+
+<img width="1394" height="688" alt="image" src="https://github.com/user-attachments/assets/b1ad3e7a-44fd-4a44-a3fe-60adf2577d94" />
+<img width="1214" height="843" alt="image" src="https://github.com/user-attachments/assets/95b254e5-f8cb-4f64-a740-13d2a6a3e2ae" />
+<img width="1917" height="811" alt="image" src="https://github.com/user-attachments/assets/9b1dfb4e-ee41-43eb-8e5e-d722803e59e5" />
+
+OCI Fastconnect was created and Status is Provisioning.
+
+<img width="1895" height="829" alt="image" src="https://github.com/user-attachments/assets/e6ea1e04-16ec-4311-b9ba-eafb1e2b140f" />
+7. Click on Settings Click on Peerings. 
+<img width="1495" height="863" alt="image" src="https://github.com/user-attachments/assets/e50cefff-5930-478c-a326-42ad6edfb74d" />
+
+8. Click on View Route Table.
+ 
+<img width="1911" height="835" alt="image" src="https://github.com/user-attachments/assets/f37cf828-b49b-48f5-a113-59fb64e1f6bb" />
+<img width="1919" height="847" alt="image" src="https://github.com/user-attachments/assets/c0312ed4-60af-4d13-a879-e09b43df4c38" />
+
+9. Check OCI Fast Connect Status changed to Provisioned.
+
+<img width="1907" height="802" alt="image" src="https://github.com/user-attachments/assets/b209a2bd-4a70-4ece-b0b5-5630ff9f8892" />
+
+10. Click on Created Fast Connect.
+
+<img width="1587" height="855" alt="image" src="https://github.com/user-attachments/assets/4d2d05c6-587a-416f-ab6b-8a87572a8b69" />
+
+11. Click on BGP Information.
+
+<img width="1919" height="827" alt="image" src="https://github.com/user-attachments/assets/8d68dae4-02a8-4fae-b9e3-a59ac8dd933f" />
+
+We have already created DRG attachment.
+
+<img width="1917" height="857" alt="image" src="https://github.com/user-attachments/assets/8f5c9aab-5bf8-4dbf-a98c-c5037605599e" />
+
+Create VMs and perform Ping operation in OCI and Azure
+<img width="746" height="491" alt="image" src="https://github.com/user-attachments/assets/c815f569-04ce-4bb6-a041-ccb1ee3669da" />
+<img width="757" height="507" alt="image" src="https://github.com/user-attachments/assets/65059fe4-4b36-4771-8660-337ec58fe068" />
+
+Reason:
+1. Express Route Connection is still not established.
+2. Go to Networking -> Virtual -> ExpressRoute Connections
+3. Click on Create.
+
+<img width="1917" height="864" alt="image" src="https://github.com/user-attachments/assets/b475243a-92c7-401f-b8ae-22e0403c0339" />
+For lab we are selecting Standard, in real time select Maximum.
+<img width="1649" height="871" alt="image" src="https://github.com/user-attachments/assets/7591db74-df64-41c0-8925-dd724f6611f1" />
+<img width="1316" height="874" alt="image" src="https://github.com/user-attachments/assets/def23405-e278-473d-8b80-20691b445e14" />
+4. Click on Netxt. Provide tags. 
+<img width="1130" height="780" alt="image" src="https://github.com/user-attachments/assets/f2d41b94-12a7-466e-a630-522e07711816" />
+<img width="1125" height="866" alt="image" src="https://github.com/user-attachments/assets/828d8c9d-c5b2-4ced-928d-aa961e9cb6ef" />
+<img width="1866" height="833" alt="image" src="https://github.com/user-attachments/assets/e2cc8727-bae4-422c-900e-463af7080f5d" />
+
+5. Check the Express Route Circuit.
+<img width="1896" height="861" alt="image" src="https://github.com/user-attachments/assets/e44e4e3c-5b12-4e39-ac86-432e60729c7e" />
+<img width="1911" height="855" alt="image" src="https://github.com/user-attachments/assets/c9194134-75fb-4537-8c3d-699cc7454824" />
+6. Click on Setting -> Select Peerings -> View RouteTable 
