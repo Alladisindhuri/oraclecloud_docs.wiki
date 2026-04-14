@@ -96,8 +96,10 @@ It does not access the data on the disks; it only queries the block device metad
 
 8. We can see a block volume of 100GB which we have created is now showing in the flip-server.
 
-9. Execute df -h
-
+9. Execute 
+```
+df -h
+```
 <img width="1746" height="981" alt="image" src="https://github.com/user-attachments/assets/0fe27eb5-3e6b-4edd-a53e-52173cef5550" />
 
 * Current Disk State Summary
@@ -123,7 +125,10 @@ sdb → Attached block volume (raw, unconfigured)
 The operating system can see the disk, but it is not usable yet
 
 > df -h command:
-df -h only displays mounted filesystems
+```
+df -h
+``` 
+only displays mounted filesystems
 
 Since sdb:
 
@@ -137,7 +142,10 @@ The attached block volume (sdb) is currently a raw disk without partition, files
 
 ### Formatting and mounting the block voulme sdb disk
  
-1. Execute fdisk /dev/sdb
+1. Execute
+```
+fdisk /dev/sdb
+```
 
 <img width="1487" height="1016" alt="image" src="https://github.com/user-attachments/assets/0f4fc8ed-c2c3-4cbe-9c1b-7b43bd7054b4" />
 
@@ -166,12 +174,16 @@ The attached block volume (sdb) is currently a raw disk without partition, files
 
 ### Steps to Create Physical Volume
 
-1. To create physical volume. Execute pvcreate /dev/sdb1.
-
+1. To create physical volume. Execute 
+```
+pvcreate /dev/sdb1.
+```
 <img width="945" height="1023" alt="image" src="https://github.com/user-attachments/assets/a31e068f-a883-480d-ab76-827708af6561" />
 
-2. For Verfication, execute pvdisplay /dev/sdb1
-
+2. For Verfication, execute 
+```
+pvdisplay /dev/sdb1
+```
 <img width="1507" height="1021" alt="image" src="https://github.com/user-attachments/assets/0c463f4a-2b2b-4910-bec8-9919ad9fcee6" />
 
 ### Steps to create Volume Group
