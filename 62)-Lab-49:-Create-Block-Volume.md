@@ -61,6 +61,9 @@ Volume encryption in block storage is used to protect data at rest. It ensures t
 ## iSCSI volume provisioning with LVM(Logical Volume Management)
 
 1. Login to the spoke instace by using jump Server.
+```
+ssh -i /root/keys/privateKey.pem opc@10.0.1.25
+```
 
 <img width="1386" height="1020" alt="image" src="https://github.com/user-attachments/assets/f721744c-828d-495e-ad27-1ade04dcc995" />
 
@@ -70,7 +73,9 @@ Volume encryption in block storage is used to protect data at rest. It ensures t
 
 3. Execute lsblk to see the list of block devices
 { Note: lsblk stands for list block devices.
-
+```
+lsblk
+```
 It reads kernel information about all block devices (disks, partitions, LVM volumes, loop devices, etc.).
 
 It does not access the data on the disks; it only queries the block device metadata.}
@@ -213,7 +218,7 @@ lvcreate -l VGsize_number -n logical_volume_name volume_group_name
 ```
 
 ```
-lvcreate -l 12759 -n lv_flip vg_flip_app
+lvcreate -l 25599 -n lv_flip vg_flip_app
 ```
 
 <img width="909" height="1027" alt="image" src="https://github.com/user-attachments/assets/a1b99834-96fa-403e-a058-730c4b6c2918" />
@@ -228,9 +233,17 @@ lvcreate -l 12759 -n lv_flip vg_flip_app
 ls -l /dev/mapper/volumeGroupName-logicalVolumeName
 ```
 
+```
+ls -l /dev/mapper/vg_flip_app-lv_flip_bv
+```
 <img width="1044" height="1019" alt="image" src="https://github.com/user-attachments/assets/8d17c48a-0508-403f-b0bf-d1f585f4759e" />
 
-6. Format the logical volume. mkfs.ext4 /dev/mapper/volumeGroupName-logicalVolumeName
+6. Format the logical volume.
+mkfs.ext4 /dev/mapper/volumeGroupName-logicalVolumeName
+
+```
+mkfs.ext4 /dev/mapper/vg_flip_app-lv_flip_bv
+```
 
 <img width="1358" height="1017" alt="image" src="https://github.com/user-attachments/assets/1c299e20-7428-4ab9-a787-cacd56fef23b" />
 
@@ -238,27 +251,42 @@ ls -l /dev/mapper/volumeGroupName-logicalVolumeName
 
 1. Create a directory(folder). Now we mount the created logical volume here. So we are converting the directory as a drive.
 
+```
+mkdir /flip
+```
+
 <img width="839" height="543" alt="image" src="https://github.com/user-attachments/assets/b1e9a1dc-421c-4bb3-9804-1450369872bd" />
 
 2. We have created a flip directory at mount point /
 
 <img width="844" height="542" alt="image" src="https://github.com/user-attachments/assets/045b7a6e-117b-4e2c-8a9b-570a9e95b7bb" />
 
-3. Mount the logical voulume to the directory we created(i.e /flip)
+3. Mount the logical voulume to the directory we created(i.e /flip) by using mount -t ext4 /dev/mapper/vgGrpName-lvName /mountPoint
 
 ```
-mount -t ext4 /dev/mapper/vgGrpName-lvName /mountPoint
+mount -t ext4 /dev/mapper/vg_flip_app-lv_flip_bv /flip
 ```
 <img width="1172" height="1017" alt="image" src="https://github.com/user-attachments/assets/88379e90-26a7-45f8-bf01-4bb5b7116c0d" />
 
 4. Execute df -h to see if the logical volume is mounted to the mount point i.e here /flip
+```
+df -h
+```
 
 <img width="920" height="303" alt="image" src="https://github.com/user-attachments/assets/a8a5ad41-ef35-40e7-8db8-71b15ea74f74" />
 
 5. To attach the block volume permenantly. we need to add this to etc files. So first take backup of the system files i.e fstab file
 
 6. Go to the directory. Copy the file we want to backup.
-
+```
+cd /etc
+```
+```
+ls -lrth fstab*
+```
+```
+cp -pr fstab fstabBackup
+```
 <img width="798" height="507" alt="image" src="https://github.com/user-attachments/assets/b3fc958a-9249-4700-ae91-67fdab33f096" />
 
 <img width="582" height="149" alt="image" src="https://github.com/user-attachments/assets/269ea020-a771-432a-a129-5b3d8694bb55" />
@@ -278,7 +306,7 @@ In the last line add the following command
 /dev/mapper/groupVolumeName-logicalVolumeName /MountPoint ext4 defaults,_netdev,nofail 0 2
 
 ```
-/dev/mapper/vg_flip_app-lv_flip_bv /MountPoint ext4 defaults,_netdev,nofail 0 2
+/dev/mapper/vg_flip_app-lv_flip_bv /flip ext4 defaults,_netdev,nofail 0 2
 ```
 
 <img width="1004" height="1014" alt="image" src="https://github.com/user-attachments/assets/5dd4781a-8c7c-44d5-85fa-07f6bfdba19f" />
