@@ -234,7 +234,7 @@ ls -l /dev/mapper/volumeGroupName-logicalVolumeName
 ```
 
 ```
-ls -l /dev/mapper/vg_flip_app-lv_flip_bv
+ls -l /dev/mapper/vg_flip_app-lv_flip
 ```
 <img width="1044" height="1019" alt="image" src="https://github.com/user-attachments/assets/8d17c48a-0508-403f-b0bf-d1f585f4759e" />
 
@@ -242,7 +242,7 @@ ls -l /dev/mapper/vg_flip_app-lv_flip_bv
 mkfs.ext4 /dev/mapper/volumeGroupName-logicalVolumeName
 
 ```
-mkfs.ext4 /dev/mapper/vg_flip_app-lv_flip_bv
+mkfs.ext4 /dev/mapper/vg_flip_app-lv_flip
 ```
 
 <img width="1358" height="1017" alt="image" src="https://github.com/user-attachments/assets/1c299e20-7428-4ab9-a787-cacd56fef23b" />
@@ -264,7 +264,7 @@ mkdir /flip
 3. Mount the logical voulume to the directory we created(i.e /flip) by using mount -t ext4 /dev/mapper/vgGrpName-lvName /mountPoint
 
 ```
-mount -t ext4 /dev/mapper/vg_flip_app-lv_flip_bv /flip
+mount -t ext4 /dev/mapper/vg_flip_app-lv_flip /flip
 ```
 <img width="1172" height="1017" alt="image" src="https://github.com/user-attachments/assets/88379e90-26a7-45f8-bf01-4bb5b7116c0d" />
 
@@ -306,7 +306,7 @@ In the last line add the following command
 /dev/mapper/groupVolumeName-logicalVolumeName /MountPoint ext4 defaults,_netdev,nofail 0 2
 
 ```
-/dev/mapper/vg_flip_app-lv_flip_bv /flip ext4 defaults,_netdev,nofail 0 2
+/dev/mapper/vg_flip_app-lv_flip /flip ext4 defaults,_netdev,nofail 0 2
 ```
 
 <img width="1004" height="1014" alt="image" src="https://github.com/user-attachments/assets/5dd4781a-8c7c-44d5-85fa-07f6bfdba19f" />
