@@ -63,4 +63,73 @@ sudo parted /dev/sdb print
 ```
 sudo growpart /dev/sdb 1
 ```
+<img width="1032" height="832" alt="image" src="https://github.com/user-attachments/assets/f355c1e7-81e4-40a5-b93e-f326a614b416" />
+
+9. Again run the partion command and check the size
+
+```
+sudo parted /dev/sdb print
+```
+<img width="1815" height="1010" alt="image" src="https://github.com/user-attachments/assets/4716d945-ed2c-43f0-86f3-bf30fbc11743" />
+
+10. Run lsblk and check the size of disk
+<img width="1174" height="981" alt="image" src="https://github.com/user-attachments/assets/7026811b-7b4b-43e6-8339-54c212af30d2" />
+
+11. Write the command to check the detailed info on the logical volume
+
+```
+lvdisplay -am /dev/mapper/vg_flip_app-lv_flip
+```
+<img width="1193" height="942" alt="image" src="https://github.com/user-attachments/assets/d56f8007-b077-4874-8239-2538b3a28da1" />
+
+From the above the logical volume is still showing 100GB
+
+12. Check the size of physical extent
+```
+pvdisplay /dev/sdb1
+```
+<img width="922" height="1020" alt="image" src="https://github.com/user-attachments/assets/ee6075ab-3eb3-4766-942c-93b272995b4d" />
+
+13. To check the logical volume of the disk run command : vg display logical_volume_name
+
+```
+vgdisplay vg_flip_app
+```
+```
+lsblk
+```
+<img width="923" height="689" alt="image" src="https://github.com/user-attachments/assets/95b11bbb-4f25-4d7e-be12-c45ad47694af" />
+
+14. Now we need to extend the logical volume to the size of physical volume
+cmd: lvextend -l +100%FREE /dev/mapper/volumegroupname-logicalvolumeName
+```
+lvextend -l +100%FREE /dev/mapper/vg_flip_app-lv_flip
+```
+<img width="1464" height="746" alt="image" src="https://github.com/user-attachments/assets/cf44b633-fa29-45ee-8fb6-53f3b301a80f" />
+
+15. again check the logical volume size using vg display and lsblk 
+
+<img width="1410" height="762" alt="image" src="https://github.com/user-attachments/assets/47e11bf6-228e-45d7-a2ce-857d04c6ce56" />
+
+Now the Logical volume is extended to the new size.
+
+16. Lets check the disk size in the mounted point. Execute df -h
+
+<img width="1116" height="955" alt="image" src="https://github.com/user-attachments/assets/9b5b4c9c-1742-4c1f-a150-bafea43d1656" />
+
+It still shows old volume size.
+
+17. Resize the extent to the new size
+
+Note: resize2fs is used to resize an ext2/3/4 filesystem after the underlying block device (like an LVM logical volume) has been resized.
+
+```
+resize2fs /dev/mapper/vg_flip_app-lv_flip
+```
+<img width="1255" height="1023" alt="image" src="https://github.com/user-attachments/assets/06c53c7b-14fe-4276-877f-59a73031761f" />
+
+18. Rerun df -h to check the disk size and the mount point.
+<img width="1178" height="878" alt="image" src="https://github.com/user-attachments/assets/0f3d381d-78d2-43fa-a9d3-74f1b5463770" />
+
+Finally the block volume is resized to its new size.
 
