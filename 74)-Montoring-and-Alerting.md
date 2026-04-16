@@ -36,3 +36,6 @@
 <img width="715" height="965" alt="image" src="https://github.com/user-attachments/assets/d9cb782d-72fb-4257-b616-4be252fdf146" />
 <img width="1896" height="1044" alt="image" src="https://github.com/user-attachments/assets/e959318e-dd0e-4f88-b681-da6412336a36" />
 <img width="1910" height="960" alt="image" src="https://github.com/user-attachments/assets/4767d42b-a76a-43ec-87f0-608ec90f394b" />
+
+2. In Observability and Management. Monitoring. Alarm status.
+<img width="1919" height="875" alt="image" src="https://github.com/user-attachments/assets/47329112-d9a8-4e2b-b264-f4b168df6b64" />
