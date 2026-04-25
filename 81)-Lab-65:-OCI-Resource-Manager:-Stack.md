@@ -289,3 +289,30 @@ Attached to the instance.
 Note: I didn't harcoded thevalues of AD and compartment, got this from data block of instance.
 
 16. Through Stack we have successfully created and attached Block volume to the instance.
+
+17. After Apply. Stack Resources shows resources it created. Also the State File.
+
+<img width="1917" height="812" alt="image" src="https://github.com/user-attachments/assets/0dedffb1-5878-4cbb-b38b-d887c3d9ba9c" />
+
+<img width="1919" height="834" alt="image" src="https://github.com/user-attachments/assets/cdc65fb2-5e96-4fb5-9c84-73a839d07f8b" />
+
+18. Lets delete the resources with Destroy.
+
+<img width="1908" height="853" alt="image" src="https://github.com/user-attachments/assets/25c31f22-fe0c-431a-8552-51f8194963f2" />
+
+19. Click on Destroy. Click on Destroy again to destroy the resources.
+
+<img width="1918" height="858" alt="image" src="https://github.com/user-attachments/assets/1a6fea1a-e97e-4058-a6b4-ec66737aadb3" />
+
+<img width="1919" height="818" alt="image" src="https://github.com/user-attachments/assets/7bec440b-1744-4ad8-97f5-8ac968820541" />
+
+<img width="1290" height="358" alt="image" src="https://github.com/user-attachments/assets/7c92de4b-e28e-4caa-9081-95f3e76d136e" />
+
+<img width="1184" height="717" alt="image" src="https://github.com/user-attachments/assets/0397af34-fa90-4692-90da-1aca69de78bd" />
+
+Successfully destroyed.
+<img width="1913" height="830" alt="image" src="https://github.com/user-attachments/assets/6970dc16-ccde-4c54-bea7-641f4fa5af4f" />
+
+<img width="1919" height="585" alt="image" src="https://github.com/user-attachments/assets/a01f1f20-68d0-409c-85a5-76a553238e8f" />
+
+
