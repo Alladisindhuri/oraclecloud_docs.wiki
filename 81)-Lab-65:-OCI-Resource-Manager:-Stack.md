@@ -152,4 +152,140 @@ Plan failed.
 
 <img width="1919" height="796" alt="image" src="https://github.com/user-attachments/assets/ed293bfe-d448-4239-b341-20e94e9c9789" />
 
-10. Lets modify and try again.
+Note: Lets modify and try again.
+Modify the code
+
+10. Go to the created stack and click on actions and click on edit.
+
+<img width="1919" height="741" alt="image" src="https://github.com/user-attachments/assets/ed41fc71-f65a-4441-87cb-62a21cb3da93" />
+
+<img width="1919" height="848" alt="image" src="https://github.com/user-attachments/assets/0b1d9533-261d-412b-9f41-405ad53d8089" />
+
+11. Select the Zip file with latest changes.
+
+<img width="1430" height="863" alt="image" src="https://github.com/user-attachments/assets/4e4e9831-9c56-4cfe-8023-95a3980e8d6f" />
+
+<img width="1230" height="849" alt="image" src="https://github.com/user-attachments/assets/ee4118c2-f0bf-4d8d-bf7f-1fac1058ee87" />
+
+12. Click Next and Save changes. Again create a plan. and execute it.
+
+<img width="1916" height="778" alt="image" src="https://github.com/user-attachments/assets/e567a806-7aec-47ed-b5ec-fa370e6774b9" />
+
+```
+<html>
+<body>
+<!--StartFragment-->
+2026/04/25 12:10:13 | [INFO] | Terraform will perform the following actions:
+-- | -- | --
+2026/04/25 12:10:13 | [INFO] |  
+2026/04/25 12:10:13 | [INFO] | # oci_core_volume.block_volume will be created
+2026/04/25 12:10:13 | [INFO] | + resource "oci_core_volume" "block_volume" {
+2026/04/25 12:10:13 | [INFO] | + auto_tuned_vpus_per_gb     = (known after apply)
+2026/04/25 12:10:13 | [INFO] | + availability_domain        = "ruuY:US-ASHBURN-AD-1"
+2026/04/25 12:10:13 | [INFO] | + backup_policy_id           = (known after apply)
+2026/04/25 12:10:13 | [INFO] | + cluster_placement_group_id = (known after apply)
+2026/04/25 12:10:13 | [INFO] | + compartment_id             = "ocid1.compartment.oc1..aaaaaaaanncwbcqlrihixoae4bhgkln3lusxggwjtircfiafl3obuot7q4hq"
+2026/04/25 12:10:13 | [INFO] | + defined_tags               = (known after apply)
+2026/04/25 12:10:13 | [INFO] | + display_name               = "flipInstanceBlockVolume"
+2026/04/25 12:10:13 | [INFO] | + freeform_tags              = (known after apply)
+2026/04/25 12:10:13 | [INFO] | + id                         = (known after apply)
+2026/04/25 12:10:13 | [INFO] | + is_auto_tune_enabled       = (known after apply)
+2026/04/25 12:10:13 | [INFO] | + is_hydrated                = (known after apply)
+2026/04/25 12:10:13 | [INFO] | + is_reservations_enabled    = (known after apply)
+2026/04/25 12:10:13 | [INFO] | + kms_key_id                 = (known after apply)
+2026/04/25 12:10:13 | [INFO] | + size_in_gbs                = "50"
+2026/04/25 12:10:13 | [INFO] | + size_in_mbs                = (known after apply)
+2026/04/25 12:10:13 | [INFO] | + state                      = (known after apply)
+2026/04/25 12:10:13 | [INFO] | + system_tags                = (known after apply)
+2026/04/25 12:10:13 | [INFO] | + time_created               = (known after apply)
+2026/04/25 12:10:13 | [INFO] | + volume_backup_id           = (known after apply)
+2026/04/25 12:10:13 | [INFO] | + volume_group_id            = (known after apply)
+2026/04/25 12:10:13 | [INFO] | + vpus_per_gb                = (known after apply)
+2026/04/25 12:10:13 | [INFO] | + xrc_kms_key_id             = (known after apply)
+2026/04/25 12:10:13 | [INFO] | }
+2026/04/25 12:10:13 | [INFO] |  
+2026/04/25 12:10:13 | [INFO] | # oci_core_volume_attachment.volume_attach will be created
+2026/04/25 12:10:13 | [INFO] | + resource "oci_core_volume_attachment" "volume_attach" {
+2026/04/25 12:10:13 | [INFO] | + attachment_type                     = "iscsi"
+2026/04/25 12:10:13 | [INFO] | + availability_domain                 = (known after apply)
+2026/04/25 12:10:13 | [INFO] | + chap_secret                         = (known after apply)
+2026/04/25 12:10:13 | [INFO] | + chap_username                       = (known after apply)
+2026/04/25 12:10:13 | [INFO] | + compartment_id                      = (known after apply)
+2026/04/25 12:10:13 | [INFO] | + device                              = (known after apply)
+2026/04/25 12:10:13 | [INFO] | + display_name                        = "flipInstanceBlockVolumeAttachment"
+2026/04/25 12:10:13 | [INFO] | + encryption_in_transit_type          = (known after apply)
+2026/04/25 12:10:13 | [INFO] | + id                                  = (known after apply)
+2026/04/25 12:10:13 | [INFO] | + instance_id                         = "ocid1.instance.oc1.iad.anuwcljsnzgirfacugxp5bu7hj3oii6ida3k2iqvamncgqnycczk6e3fwrda"
+2026/04/25 12:10:13 | [INFO] | + ipv4                                = (known after apply)
+2026/04/25 12:10:13 | [INFO] | + ipv6                                = (known after apply)
+2026/04/25 12:10:13 | [INFO] | + iqn                                 = (known after apply)
+2026/04/25 12:10:13 | [INFO] | + is_agent_auto_iscsi_login_enabled   = (known after apply)
+2026/04/25 12:10:13 | [INFO] | + is_multipath                        = (known after apply)
+2026/04/25 12:10:13 | [INFO] | + is_pv_encryption_in_transit_enabled = (known after apply)
+2026/04/25 12:10:13 | [INFO] | + is_read_only                        = (known after apply)
+2026/04/25 12:10:13 | [INFO] | + is_shareable                        = (known after apply)
+2026/04/25 12:10:13 | [INFO] | + is_volume_created_during_launch     = (known after apply)
+2026/04/25 12:10:13 | [INFO] | + iscsi_login_state                   = (known after apply)
+2026/04/25 12:10:13 | [INFO] | + multipath_devices                   = (known after apply)
+2026/04/25 12:10:13 | [INFO] | + port                                = (known after apply)
+2026/04/25 12:10:13 | [INFO] | + state                               = (known after apply)
+2026/04/25 12:10:13 | [INFO] | + time_created                        = (known after apply)
+2026/04/25 12:10:13 | [INFO] | + use_chap                            = (known after apply)
+2026/04/25 12:10:13 | [INFO] | + volume_id                           = (known after apply)
+2026/04/25 12:10:13 | [INFO] | }
+2026/04/25 12:10:13 | [INFO] |  
+2026/04/25 12:10:13 | [INFO] | Plan: 2 to add, 0 to change, 0 to destroy.
+2026/04/25 12:10:13 | [INFO] |  
+2026/04/25 12:10:13 | [INFO] | Changes to Outputs:
+2026/04/25 12:10:13 | [INFO] | + attachment_state = (known after apply)
+2026/04/25 12:10:13 | [INFO] | + volume_id        = (known after apply)
+2026/04/25 12:10:13 | [INFO] |  
+2026/04/25 12:10:13 | [INFO] | ─────────────────────────────────────────────────────────────────────────────
+2026/04/25 12:10:13 | [INFO] |  
+2026/04/25 12:10:13 | [INFO] | Saved the plan to: <path hidden>
+2026/04/25 12:10:13 | [INFO] |  
+2026/04/25 12:10:13 | [INFO] | To perform exactly these actions, run the following command to apply:
+2026/04/25 12:10:13 | [INFO] | terraform apply "<path hidden>"
+
+<!--EndFragment-->
+</body>
+</html>
+```
+<img width="706" height="201" alt="image" src="https://github.com/user-attachments/assets/71f1d495-fc9b-4674-b4c5-d473cfefdcee" />
+
+<img width="793" height="196" alt="image" src="https://github.com/user-attachments/assets/b4111afe-3cc1-4a0f-b1e2-f30adc4c7df3" />
+
+<img width="607" height="54" alt="image" src="https://github.com/user-attachments/assets/5ae489f0-09d7-4b0a-aaaa-56eb6bb6e3f9" />
+
+13. Now we can see plan is succeeded.
+
+<img width="1396" height="723" alt="image" src="https://github.com/user-attachments/assets/b1edb896-60c5-4422-9b59-5cde1c728e7a" />
+
+14. Open Stack details. Click on Actions and Click on Apply.
+
+<img width="1893" height="835" alt="image" src="https://github.com/user-attachments/assets/59070324-af68-43d0-b305-6aebd57e72b7" />
+
+<img width="1917" height="840" alt="image" src="https://github.com/user-attachments/assets/dbfdb111-4975-48eb-bdab-f9ff056e1f78" />
+
+<img width="1605" height="198" alt="image" src="https://github.com/user-attachments/assets/6ab61b24-ad39-4652-bb7b-9bee7ce97a0b" />
+
+The dropdown showing approved plans only. You can select anyone if there are no changes to the stack after successful plans.
+
+Select one option and click on Apply.
+
+<img width="1912" height="856" alt="image" src="https://github.com/user-attachments/assets/0c092b7f-acf1-49b9-92c6-cecfce5e415f" />
+<img width="1644" height="641" alt="image" src="https://github.com/user-attachments/assets/dfbd93c1-1f7b-40ce-8af7-230a61da1e9c" />
+
+15. Check the Block Storage and Instance. If it is created and attached to the instance.
+
+* Created Block Volume.
+
+<img width="1912" height="743" alt="image" src="https://github.com/user-attachments/assets/7532bbf8-fcb9-493b-8965-be754d87ac08" />
+<img width="1685" height="783" alt="image" src="https://github.com/user-attachments/assets/2fedfa2f-ae12-4831-9239-1c02b8f16d1f" />
+
+Attached to the instance.
+<img width="1687" height="755" alt="image" src="https://github.com/user-attachments/assets/dda055dd-5987-41f9-af8c-6c5370ad8471" />
+<img width="1683" height="774" alt="image" src="https://github.com/user-attachments/assets/61a85e4e-1592-41b1-85bb-f44b4a4ac0ef" />
+Note: I didn't harcoded thevalues of AD and compartment, got this from data block of instance.
+
+16. Through Stack we have successfully created and attached Block volume to the instance.
