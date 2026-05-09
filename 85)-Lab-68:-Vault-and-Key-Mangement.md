@@ -18,4 +18,34 @@ when do we create a virtual Private vault?
 * Now Vault is created.
 <img width="1918" height="726" alt="image" src="https://github.com/user-attachments/assets/e770414a-d7cd-4d42-9478-acf3797135e7" />
 
+* Click on Master Encryption Keys. Click on Create Key. Give name and sselect protection type. click on create.
 
+<img width="1915" height="593" alt="image" src="https://github.com/user-attachments/assets/baec471e-d0af-43de-b51c-1b2a2dbd1799" />
+
+<img width="1918" height="838" alt="image" src="https://github.com/user-attachments/assets/d9b4071d-bbb3-4986-a286-a90a52585524" />
+
+<img width="1918" height="847" alt="image" src="https://github.com/user-attachments/assets/c4c58874-3c93-453b-8fcf-29ff9e3c6b58" />
+
+<img width="1918" height="461" alt="image" src="https://github.com/user-attachments/assets/3d16eb2a-5e27-4d58-bd17-d4c1db6ec8df" />
+
+* Click on Versions. For every 6 months or 1 yr rotate keys.
+
+<img width="1918" height="581" alt="image" src="https://github.com/user-attachments/assets/a52a9d3e-1dbc-4655-8815-dcc753f4719b" />
+
+<img width="1833" height="675" alt="image" src="https://github.com/user-attachments/assets/3c70a900-c434-4e84-992f-59648622994b" />
+
+<img width="1917" height="736" alt="image" src="https://github.com/user-attachments/assets/3ff3d720-a2c5-43f5-a3a9-bdfddce5f767" />
+
+Assign this key to Block Storage:
+
+* Open Block storage.
+
+<img width="1912" height="847" alt="image" src="https://github.com/user-attachments/assets/5254bb99-dcc7-4c56-8a3e-0319527c1034" />
+
+* In Encryption Key click on Assign. 
+
+<img width="1918" height="868" alt="image" src="https://github.com/user-attachments/assets/b2af92ad-229f-45d3-a730-fc6cab1ad34d" />
+
+* Click on Assign.
+
+ 
