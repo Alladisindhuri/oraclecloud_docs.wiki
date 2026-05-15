@@ -36,6 +36,13 @@ when do we create a virtual Private vault?
 
 <img width="1917" height="736" alt="image" src="https://github.com/user-attachments/assets/3ff3d720-a2c5-43f5-a3a9-bdfddce5f767" />
 
+
+
+Create policy for Vaults:
+
+<img width="1918" height="855" alt="image" src="https://github.com/user-attachments/assets/efa673a4-0ced-4d9d-90fa-904de413c3ad" />
+
+
 Assign this key to Block Storage:
 
 * Open Block storage.
@@ -47,5 +54,10 @@ Assign this key to Block Storage:
 <img width="1918" height="868" alt="image" src="https://github.com/user-attachments/assets/b2af92ad-229f-45d3-a730-fc6cab1ad34d" />
 
 * Click on Assign.
+<img width="1918" height="852" alt="image" src="https://github.com/user-attachments/assets/323b6603-ea72-4af8-ad59-91038a710b78" />
+
+<img width="1876" height="856" alt="image" src="https://github.com/user-attachments/assets/f378c6e5-205d-4090-8c4a-556602693a0b" />
+
+
 
  
