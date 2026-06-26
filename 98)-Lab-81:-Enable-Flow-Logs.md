@@ -24,3 +24,26 @@ Steps to create Capture Filter:
 
 <img width="1918" height="437" alt="image" src="https://github.com/user-attachments/assets/49dfe2df-d26a-4226-b06c-2ae8633ea33d" />
 
+* Click on Create Capture button.
+
+<img width="1912" height="852" alt="image" src="https://github.com/user-attachments/assets/fdf2e35a-d6f7-413f-8121-9108a1186f60" />
+
+<img width="1912" height="862" alt="image" src="https://github.com/user-attachments/assets/2191a865-7aad-4a62-b8dc-ca920591791c" />
+
+* Click on create.
+
+<img width="1892" height="638" alt="image" src="https://github.com/user-attachments/assets/cf25df79-afbb-4e42-9766-c99f4e83ee03" />
+<img width="1918" height="628" alt="image" src="https://github.com/user-attachments/assets/34c0e8da-b236-4a2d-9bdb-0fb8726c4638" />
+
+* Copy OCID of the Capture filter
+
+# Enable Flow Log
+
+* Go to VCN-> Subnet-> monitoring-logs
+* Click on Enable flow log
+<img width="1912" height="872" alt="image" src="https://github.com/user-attachments/assets/8381491f-1877-43c7-8d78-e65099af1bc8" />
+<img width="1913" height="832" alt="image" src="https://github.com/user-attachments/assets/cf2c5519-ac72-4744-a9b7-9308e3467b9a" />
+
+* Click on Enable Log.
+
+## Analyze logs
