@@ -157,6 +157,46 @@ Go to each node anc check the monitoring
 <img width="1919" height="891" alt="image" src="https://github.com/user-attachments/assets/57cfba2e-be8a-48e7-b322-bdf94f20681a" />
 <img width="1919" height="727" alt="image" src="https://github.com/user-attachments/assets/7481f473-dd5b-4a1a-869b-776575118f15" />
 
+Subnets, SL rules, RT rules:
+* VCN OKE
+<img width="1919" height="833" alt="image" src="https://github.com/user-attachments/assets/77ff9856-8d59-4f85-b220-9a1db60fd9f0" />
+
+* Open node subnet. 
+<img width="1917" height="780" alt="image" src="https://github.com/user-attachments/assets/4c397d75-da2d-4f93-a929-54edf67a7460" />
+
+<img width="1897" height="843" alt="image" src="https://github.com/user-attachments/assets/88721a19-a528-4ad2-add0-b097b857cc14" />
+<img width="1902" height="835" alt="image" src="https://github.com/user-attachments/assets/78aaea10-044e-47f2-b4e1-d2cb0279725f" />
+
+* Open End[point subnet
+<img width="1919" height="769" alt="image" src="https://github.com/user-attachments/assets/f7817900-4ae4-426f-9095-3d5e87964f81" />
+<img width="1919" height="858" alt="image" src="https://github.com/user-attachments/assets/18e190f1-0572-444a-b846-f8a5aae8c7af" />
+
+* Service Subnet
+<img width="1852" height="743" alt="image" src="https://github.com/user-attachments/assets/0eb9796a-99b3-4c28-99a8-565335fc087f" />
+
+<img width="1919" height="868" alt="image" src="https://github.com/user-attachments/assets/7a5f90e1-8129-4105-b1be-bb76215bf28d" />
+
+Route Table:
+<img width="1917" height="819" alt="image" src="https://github.com/user-attachments/assets/8384ff22-9260-4b53-bd83-a11d6b622317" />
+Private RT ruote rules
+<img width="1853" height="808" alt="image" src="https://github.com/user-attachments/assets/7ec7e859-2e0b-44eb-91cb-0ab85f846ea8" />
+Public RT Route rules
+<img width="1919" height="788" alt="image" src="https://github.com/user-attachments/assets/09c41b73-52d5-4b61-b61e-3ffb095170d8" />
+
+* Node Subnet: Private Rt
+<img width="1896" height="843" alt="image" src="https://github.com/user-attachments/assets/932076e2-086f-41e8-a48e-6fd6534cb984" />
+
+* Endpoint Subnet: Public RT
+<img width="1916" height="842" alt="image" src="https://github.com/user-attachments/assets/2dc20f6a-fc55-4085-b370-f3a4a83c9eb1" />
+
+* Service Subnet: Public RT
+<img width="1887" height="810" alt="image" src="https://github.com/user-attachments/assets/22ba8867-b07b-41b9-9bf5-c9d68e22b12e" />
+
+
+Gateways:
+<img width="1911" height="957" alt="image" src="https://github.com/user-attachments/assets/968c32b5-c8bc-43a4-ab89-3daec20e7274" />
+
+
 1. The Kubernetes API Endpoint Subnet
 * Name in image: oke-k8sApiEndpoint-subnet-quick-okie_cluster-59f5e507c-regional
 * CIDR & Access: 10.0.0.0/28 | Private
