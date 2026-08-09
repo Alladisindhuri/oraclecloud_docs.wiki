@@ -208,7 +208,9 @@ kubectl create deployment app-deploy --image=nginx:latest --replicas=2 -n app
 <img width="1911" height="531" alt="image" src="https://github.com/user-attachments/assets/13e0923b-2240-47a8-95a7-5ec97f0ed170" />
 
 13. Now we have created application, check if two pods are running
+<img width="1906" height="655" alt="image" src="https://github.com/user-attachments/assets/1a275ccf-88e6-43c6-9281-d3c6e3556be7" />
 
 ```
 kubectl get pods -n app
 ```
+
