@@ -214,3 +214,5 @@ kubectl create deployment app-deploy --image=nginx:latest --replicas=2 -n app
 kubectl get pods -n app
 ```
 
+<img width="1555" height="797" alt="image" src="https://github.com/user-attachments/assets/9a1f962f-ec90-4585-b8fa-8dc0d7465886" />
+
