@@ -163,8 +163,6 @@ serviceaccounts                     sa           v1                             
 ```
 namespaces                          ns           v1                                false        Namespace
 ```
-namespaces                          ns           v1                                false        Namespace
-```
 
 8. To check the API- version
 
@@ -175,5 +173,44 @@ kubectl api-versions
 <img width="1555" height="797" alt="image" src="https://github.com/user-attachments/assets/9a1f962f-ec90-4585-b8fa-8dc0d7465886" />
 
 9. Get Pods:
+```
+kubectl get pods
+```
+<img width="1817" height="790" alt="image" src="https://github.com/user-attachments/assets/4766694e-e0f2-4159-9f6f-ed20ef6a24bb" />
+
+By above command we can there is only one "default" namespace and there are no pods running in it.
+
+10. Create new namespace
+
+```
+kubectl create namespace app
+
+```
+<img width="1901" height="802" alt="image" src="https://github.com/user-attachments/assets/920eb5cb-6737-4f2d-8ac6-e745094d3c2e" />
+
+11. To check the pods in new namespace
+
+```
+kubectl get pods -n [namespace_name]
+```
+```
+kubectl get pods -n app
+```
+<img width="1148" height="692" alt="image" src="https://github.com/user-attachments/assets/104055af-5dfb-445d-94b1-d9cb9a6b2b4e" />
+
+12. To create an application
+
+```
+kubectl create deployment app-deploy --image=nginx:latest --replicas=2 -n app
+```
+
+<img width="1911" height="531" alt="image" src="https://github.com/user-attachments/assets/13e0923b-2240-47a8-95a7-5ec97f0ed170" />
+
+13. Now we have created application, check if two pods are running
+
+```
+kubectl get pods -n app
+```
+<img width="1906" height="655" alt="image" src="https://github.com/user-attachments/assets/1a275ccf-88e6-43c6-9281-d3c6e3556be7" />
 
 
